@@ -1,3 +1,0 @@
----
-title: "Topological Data Analysis Using EHE Data"
----

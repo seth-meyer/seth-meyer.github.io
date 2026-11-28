@@ -1,0 +1,12 @@
+---
+title: "Projects"
+description: "Write-ups of analyses, code, and side projects."
+listing:
+  contents: projects
+  type: grid
+  grid-columns: 2
+  image-height: 180px
+  sort: "title"
+  categories: true
+  fields: [image, title, description, categories]
+---

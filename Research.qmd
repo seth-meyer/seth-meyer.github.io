@@ -1,0 +1,36 @@
+---
+title: "Research"
+---
+
+I study county-level HIV surveillance and federal HIV prevention funding in the United States, using panel econometrics, forecasting, and topological data analysis. My advisor is Scott J. Adams.
+
+## Work in progress
+
+::: {.area}
+### Using County-Level STI Surveillance to Characterize HIV Burden: A Regional Index for California and Florida
+
+I build a regional index from county chlamydia, gonorrhea, and primary and secondary syphilis rates to test whether bacterial STI surveillance can show where diagnosed HIV burden sits across counties in California and Florida (2008–2024). Using a county-year panel built from CDC AtlasPlus data, I estimate region-by-disease specifications with year fixed effects, CR2 cluster-robust inference, and multiple imputation for suppressed HIV counts. STI indices mark between-county differences in HIV burden but do not improve forecasts.
+
+The analysis runs in [stif-app](projects/sti-forecasting.qmd), which extends it to other states and produces matching R and Python replication scripts.
+:::
+
+::: {.area .rust}
+### Federal HIV Prevention Funding and HIV Outcomes: Evidence from CDC PS21-2102 in Los Angeles County, CA
+:::
+
+## Research software
+
+[stif-app](projects/sti-forecasting.qmd)
+: A Shiny for Python app that tests, state by state, whether county STI rates show where diagnosed HIV burden is concentrated.
+
+[TDA-EHE](projects/tda-ehe.qmd)
+: Topological data analysis of county HIV hotspots from 2008 to 2024, and a test of whether the [Ending the HIV Epidemic](https://www.hiv.gov/federal-response/ending-the-hiv-epidemic/overview) initiative changed their structure. Working results, not peer reviewed.
+
+## Data
+
+Most of this work uses county-level surveillance data from CDC's [NCHHSTP AtlasPlus](https://gis.cdc.gov/grasp/nchhstpatlas/main.html), alongside population figures from the Census and the American Community Survey.
+
+## Elsewhere
+
+- ORCID: [0009-0005-7062-1114](https://orcid.org/0009-0005-7062-1114)
+- Code: [github.com/seth-meyer](https://github.com/seth-meyer)

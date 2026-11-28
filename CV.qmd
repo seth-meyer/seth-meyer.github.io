@@ -1,0 +1,53 @@
+---
+title: "Curriculum Vitae"
+toc: true
+---
+
+[Download PDF](files/Seth-Meyer-CV.pdf){.btn .btn-primary} &nbsp; [meyer542@uwm.edu](mailto:meyer542@uwm.edu) · [LinkedIn](https://www.linkedin.com/in/sethjcmeyer/) · ORCID [0009-0005-7062-1114](https://orcid.org/0009-0005-7062-1114)
+
+Economics PhD candidate (health, public economics, econometrics) studying county-level HIV surveillance and federal HIV prevention funding. Ten years in bank risk and BSA/AML compliance, including directing programs at two community banks.
+
+## Education
+
+**PhD, Economics** · University of Wisconsin–Milwaukee · expected 2030
+: Passed qualifying exams June 2026. Advisor: Scott J. Adams.
+
+**MA, Economics** · University of Wisconsin–Milwaukee · 2026
+: Certificate in Applied Econometrics and Data Analysis.
+
+**BS, Mathematics** · Minnesota State University Moorhead · 2015
+
+## Research in progress
+
+- *Using County-Level STI Surveillance to Characterize HIV Burden: A Regional Index for California and Florida.* [Details](Research.qmd)
+- *Federal HIV Prevention Funding and HIV Outcomes: Evidence from CDC PS21-2102 in Los Angeles County, CA.*
+
+Research software: [stif-app](projects/sti-forecasting.qmd), [TDA-EHE](projects/tda-ehe.qmd).
+
+## Teaching
+
+**Graduate Teaching Assistant** · Department of Economics, University of Wisconsin–Milwaukee · 2025–present
+: Instructor, Economics 110 (Economics of Personal Finance): Fall 2026, Spring 2027.
+: TA, Economics 104 (Principles of Macroeconomics): Fall 2025, Spring 2026.
+
+## Professional experience
+
+**BSA/AML Officer** · Community State Bank (Union Grove, WI); State Bank of Lake Park (Lake Park, MN) · 2021–2024
+: Directed BSA/AML and audit programs across two community banks, reporting to executives, boards, and federal regulators (FDIC). Led responses to state and federal examinations and rebuilt internal-control and audit frameworks.
+
+**Fraud Prevention Associate** · Bank of the West (Fargo, ND) · 2016–2020
+: Built tools that saved the team 70 hours of data entry a month (2017 Banking Service Group Hero Award). Reviewed high-risk alerts across online banking, ACH, Zelle, and mobile channels.
+
+**Customer Service Representative and Team Lead** · Bank of the West (Fargo, ND) · 2014–2016
+: Promoted to team lead, coaching agents and resolving escalated complaints.
+
+## Skills
+
+Languages and tools
+: R, Python, Git, LaTeX, JupyterLab
+
+Econometrics and causal inference
+: Panel data and fixed effects, difference-in-differences, instrumental variables, time series, forecasting
+
+Machine learning
+: LASSO, ridge, random forests, scikit-learn, NumPy, PyTorch, TensorFlow

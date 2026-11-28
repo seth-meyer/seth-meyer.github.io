@@ -1,0 +1,19 @@
+---
+title: "Teaching"
+---
+
+I teach in the Department of Economics at the University of Wisconsin–Milwaukee.
+
+## Instructor
+
+::: {.area}
+### Economics 110: Economics of Personal Finance
+Fall 2026, Spring 2027
+:::
+
+## Teaching assistant
+
+::: {.area .rust}
+### Economics 104: Principles of Macroeconomics
+Fall 2025, Spring 2026
+:::

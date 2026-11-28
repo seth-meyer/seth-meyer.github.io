@@ -1,0 +1,5 @@
+---
+title: 
+---
+
+Copy this file to reproduce generic template for use in website development.

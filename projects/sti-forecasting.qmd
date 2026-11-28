@@ -1,0 +1,52 @@
+---
+title: "stif-app: STI Forecasting"
+description: "A Shiny for Python app that tests, state by state, whether county STI rates show where diagnosed HIV burden is concentrated."
+categories: [HIV, STIs, econometrics, forecasting, Shiny]
+image: images/sti-forecasting.svg
+---
+
+[View the code on GitHub](https://github.com/seth-meyer/US-STI-Econometrics-Dashboard){.btn .btn-primary}
+
+## What it is
+
+stif-app is a [Shiny for Python](https://shiny.posit.co/py/) application for analyzing sexually transmitted infections (STIs) and HIV at the county level across the United States. It runs the analysis behind the first paper of my dissertation. That paper asks whether county STI rates, which are reported far more completely than HIV counts, can show where diagnosed HIV burden is concentrated. The app takes that analysis beyond California to other states.
+
+## How it is built
+
+The app combines three earlier projects:
+
+- the original STI Index analysis for California, written in R;
+- a county-level forecaster from a graduate machine-learning course;
+- a population and Ending the HIV Epidemic dashboard.
+
+It uses CDC [AtlasPlus](https://gis.cdc.gov/grasp/nchhstpatlas/main.html) county data for all 50 states and DC: HIV diagnoses and prevalence for 2008–2024, and chlamydia, gonorrhea, and primary and secondary syphilis for 2000–2023. Population figures come from AtlasPlus, the 2020 Census, and the American Community Survey.
+
+A test suite checks the statistics against independent implementations. The app reproduces the original California results to about eight decimal places.
+
+## What it can do
+
+Build a regional STI index
+: Each county's rate is measured against its region's mean in a base year. Users draw the regions themselves and can turn on population weighting.
+
+Estimate the HIV–STI relationship
+: For each state it runs 24 regressions (4 regions × 2 HIV measures × 3 STIs) with year fixed effects and county-clustered inference, using either a wild cluster bootstrap or CR2 standard errors. Placebo tests and robustness checks are included.
+
+Test prediction
+: It checks whether last year's STI index predicts a county's HIV rate better than simply carrying last year's rate forward.
+
+Forecast
+: It produces one-year-ahead county forecasts with ridge, LASSO, and elastic net, along with back-tests, prediction intervals, and spatial diagnostics (Moran's I, LISA).
+
+Handle suppressed data openly
+: It records whether each county-year value was reported, zero, suppressed, or unavailable. Suppressed HIV counts can be excluded, or filled in within their known range of 1 to 4 cases.
+
+Report everything
+: Each run produces a PDF that records its full configuration, the figures and tables as files, and standalone R and Python scripts that reproduce the results without the app.
+
+## Why it matters
+
+Small counties often have their HIV counts suppressed, while their STI surveillance is much more complete. If STI rates track where HIV burden sits, health departments have a fuller map to work from. stif-app makes that question testable state by state. It also makes every answer checkable: each result carries its configuration, and anyone can rerun it in R or Python.
+
+::: {.callout-note title="Scope"}
+stif-app describes associations, not causes. It does not estimate the effect of any program, and HIV diagnoses reflect testing as well as transmission.
+:::

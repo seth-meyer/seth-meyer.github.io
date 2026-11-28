@@ -1,21 +1,40 @@
 project:
   type: website
+  render:
+    - "**/*.qmd"
+    - "!Template.qmd"   # scratch template, not a real page
 
 website:
   title: "Seth Meyer"
+  site-url: https://seth-meyer.github.io
+  description: "Economics PhD candidate at UW–Milwaukee studying county-level HIV surveillance and federal HIV prevention funding."
+  favicon: images/favicon.svg
+  open-graph: true
   navbar:
     left:
-      - href: index.qmd
-        text: Home
-      - about.qmd
+      - text: Research
+        href: Research.qmd
+      - text: Projects
+        href: Projects.qmd
+      - text: Teaching
+        href: Teaching.qmd
+      - text: CV
+        href: CV.qmd
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/sethjcmeyer/
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/seth-meyer
+        aria-label: GitHub
+  page-footer:
+    left: "© 2026 Seth Meyer · ORCID [0009-0005-7062-1114](https://orcid.org/0009-0005-7062-1114)"
+    right: "Built with [Quarto](https://quarto.org)"
 
 format:
   html:
     theme:
       - cosmo
       - brand
-    css: styles.css
-    toc: true
-
-
-
+      - styles.scss
+    toc: false

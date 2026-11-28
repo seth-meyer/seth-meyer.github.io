@@ -1,5 +1,59 @@
 ---
 title: "Seth Meyer"
+image: images/headshot-crop.jpg
+about:
+  template: trestles
+  image: images/headshot-crop.jpg
+  image-shape: rounded
+  image-width: 14em
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:meyer542@uwm.edu
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/sethjcmeyer/
+    - icon: github
+      text: GitHub
+      href: https://github.com/seth-meyer
+    - icon: person-badge
+      text: ORCID
+      href: https://orcid.org/0009-0005-7062-1114
+    - icon: file-earmark-text
+      text: CV
+      href: CV.qmd
 ---
 
-Hi mom!
+::: {.lede}
+I'm a PhD candidate in economics at the University of Wisconsin–Milwaukee, working in health economics, public economics, and econometrics.
+:::
+
+My dissertation studies county-level HIV surveillance and federal HIV prevention funding in the United States. Alongside the papers I build open, reproducible research software. [stif-app](projects/sti-forecasting.qmd) tests whether county STI rates show where diagnosed HIV burden is concentrated. [TDA-EHE](projects/tda-ehe.qmd) uses topological data analysis to map HIV hotspots across U.S. counties and to test whether the federal Ending the HIV Epidemic initiative changed them.
+
+Before graduate school I spent ten years in bank risk and BSA/AML compliance, including directing programs at two community banks.
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+### Interests
+
+- Health economics
+- Public economics
+- Econometrics and forecasting
+- HIV and STI surveillance
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### Education
+
+**PhD, Economics** · expected 2030<br>
+University of Wisconsin–Milwaukee
+
+**MA, Economics** · 2026<br>
+University of Wisconsin–Milwaukee
+
+**BS, Mathematics** · 2015<br>
+Minnesota State University Moorhead
+:::
+
+:::

@@ -1,3 +1,0 @@
----
-title: "Modeling AtlasPlus Data: Forecasting (USA)"
----

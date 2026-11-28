@@ -1,0 +1,33 @@
+# Site-wide colors and fonts. Change a value here and every page follows.
+meta:
+  name: Seth Meyer
+
+color:
+  palette:
+    ink: "#1c2430"
+    paper: "#fbfaf7"
+    teal: "#0b6e74"
+    rust: "#b4532a"
+    slate: "#5b6672"
+  foreground: ink
+  background: paper
+  primary: teal
+  secondary: slate
+
+typography:
+  fonts:
+    - family: Inter
+      source: google
+    - family: Source Serif 4
+      source: google
+    - family: JetBrains Mono
+      source: google
+  base:
+    family: Inter
+    line-height: 1.65
+  headings:
+    family: Source Serif 4
+    weight: 600
+  monospace: JetBrains Mono
+  link:
+    color: teal
