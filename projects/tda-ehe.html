@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Topological data analysis of county HIV hotspots, 2008–2024, and a test of whether the Ending the HIV Epidemic initiative changed them.">
 
-<title>Topological Data Analysis Using EHE Data – Seth Meyer</title>
+<title>TDA-EHE: The Shape of HIV Across U.S. Counties – Seth Meyer</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -26,23 +27,28 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
-<script src="site_libs/clipboard/clipboard.min.js"></script>
-<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="site_libs/quarto-search/fuse.min.js"></script>
-<script src="site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="./">
-<script src="site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/popper.min.js"></script>
-<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
-<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-158031087360bce0ff56dc785ce39e06.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../images/favicon.svg" rel="icon" type="image/svg+xml">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-6a50bd621f08fdc5c26e43d254df0a90.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-9bfc61b20ce54e18ae6b25bf56d136e1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-6a50bd621f08fdc5c26e43d254df0a90.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-1224fde92f0aa05d3d73a8267a821618.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-fc76e4cd5b5fb700e4feff0ad16d70d4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-1224fde92f0aa05d3d73a8267a821618.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -72,7 +78,10 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
 
-<link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="TDA-EHE: The Shape of HIV Across U.S. Counties – Seth Meyer">
+<meta property="og:description" content="Topological data analysis of county HIV hotspots, 2008–2024, and a test of whether the Ending the HIV Epidemic initiative changed them.">
+<meta property="og:image" content="https://seth-meyer.github.io/projects/images/tda-ehe.svg">
+<meta property="og:site_name" content="Seth Meyer">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -82,7 +91,7 @@ ul.task-list li input[type="checkbox"] {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="./index.html">
+    <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">Seth Meyer</span>
     </a>
   </div>
@@ -93,12 +102,32 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="./index.html"> 
-<span class="menu-text">Home</span></a>
+    <a class="nav-link" href="../Research.html"> 
+<span class="menu-text">Research</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./about.html"> 
-<span class="menu-text">About</span></a>
+    <a class="nav-link" href="../Projects.html"> 
+<span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../Teaching.html"> 
+<span class="menu-text">Teaching</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../CV.html"> 
+<span class="menu-text">CV</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/sethjcmeyer/"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/seth-meyer"> <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+<span class="menu-text"></span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -111,17 +140,38 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#what-it-is" id="toc-what-it-is" class="nav-link active" data-scroll-target="#what-it-is">What it is</a></li>
+  <li><a href="#how-it-is-built" id="toc-how-it-is-built" class="nav-link" data-scroll-target="#how-it-is-built">How it is built</a></li>
+  <li><a href="#what-it-can-do" id="toc-what-it-can-do" class="nav-link" data-scroll-target="#what-it-can-do">What it can do</a></li>
+  <li><a href="#why-it-matters" id="toc-why-it-matters" class="nav-link" data-scroll-target="#why-it-matters">Why it matters</a></li>
+  <li><a href="#what-it-finds-and-its-limits" id="toc-what-it-finds-and-its-limits" class="nav-link" data-scroll-target="#what-it-finds-and-its-limits">What it finds, and its limits</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Topological Data Analysis Using EHE Data</h1>
-</div>
+<h1 class="title">TDA-EHE: The Shape of HIV Across U.S. Counties</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">HIV</div>
+    <div class="quarto-category">topology</div>
+    <div class="quarto-category">EHE</div>
+    <div class="quarto-category">Shiny</div>
+  </div>
+  </div>
 
+<div>
+  <div class="description">
+    Topological data analysis of county HIV hotspots, 2008–2024, and a test of whether the Ending the HIV Epidemic initiative changed them.
+  </div>
+</div>
 
 
 <div class="quarto-title-meta">
@@ -136,8 +186,72 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<p><a href="https://github.com/seth-meyer/TDA-EHE" class="btn btn-primary">View the code on GitHub</a></p>
+<div class="callout callout-style-default callout-warning callout-titled" title="Working results">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>Working results
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Research software, v1 (November 2026). These are working results and have not been peer reviewed.</p>
+</div>
+</div>
+<p>An interactive tool that uses topological data analysis to map HIV hotspots across U.S. counties from 2008 to 2024. It shows how they are arranged, how they connect, and how they change over time, and it tests whether the federal <a href="https://www.hiv.gov/federal-response/ending-the-hiv-epidemic/overview">Ending the HIV Epidemic</a> (EHE) initiative changed that structure.</p>
+<section id="what-it-is" class="level2">
+<h2 class="anchored" data-anchor-id="what-it-is">What it is</h2>
+<p>TDA-EHE is a research pipeline and interactive app built for my dissertation on the EHE initiative. It treats the county HIV diagnosis rate as terrain over the map. Peaks are hotspots. A peak’s <strong>prominence</strong> is how far it rises above the lowest point you have to cross to reach higher ground.</p>
+</section>
+<section id="how-it-is-built" class="level2">
+<h2 class="anchored" data-anchor-id="how-it-is-built">How it is built</h2>
+<dl>
+<dt>Data</dt>
+<dd>
+Public CDC <a href="https://gis.cdc.gov/grasp/nchhstpatlas/main.html">AtlasPlus</a> county counts of HIV diagnoses and prevalence (ages 13+), plus Census county boundaries. Diagnoses are not new infections: they move with testing as well as with transmission.
+</dd>
+<dt>Smoothing</dt>
+<dd>
+Empirical-Bayes rates. Counts the CDC suppresses (1–4 cases) are treated as a range, not as zero.
+</dd>
+<dt>Topology</dt>
+<dd>
+Persistent homology on the network of neighboring counties, plus merge trees, watershed basins, and hotspot tracking from year to year.
+</dd>
+<dt>Inference</dt>
+<dd>
+An event study in R, wild cluster bootstrap p-values, and a second bootstrap that measures how much of the structure is just count noise.
+</dd>
+<dt>App</dt>
+<dd>
+Shiny for Python, backed by a tested Python pipeline. Every design decision is logged with its reason.
+</dd>
+</dl>
+</section>
+<section id="what-it-can-do" class="level2">
+<h2 class="anchored" data-anchor-id="what-it-can-do">What it can do</h2>
+<p>Choose the nation or any contiguous state, then a year and a smoothing method. Each state includes a ring of neighboring counties so its borders aren’t treated as the edge of the map. From there you can:</p>
+<ul>
+<li>click a hotspot to see its peak and the low point that separates it from higher ground;</li>
+<li>see which hotspot each county belongs to, including across state lines;</li>
+<li>follow hotspots as they appear, merge, and disappear over time;</li>
+<li>overlay the counties EHE designated;</li>
+<li>check, year by year, how much of the data is published, zero, or suppressed.</li>
+</ul>
+</section>
+<section id="why-it-matters" class="level2">
+<h2 class="anchored" data-anchor-id="why-it-matters">Why it matters</h2>
+<p>A standard map ranks counties by how high their rates are. Prominence ranks them by how much they stand out from their surroundings, which is a different question. The results show which EHE counties are hotspots in their own right and which sit on the slopes of a neighbor’s hotspot.</p>
+</section>
+<section id="what-it-finds-and-its-limits" class="level2">
+<h2 class="anchored" data-anchor-id="what-it-finds-and-its-limits">What it finds, and its limits</h2>
+<p>An event study of prominence finds no detectable change after 2020 (453 hotspot pairs, 29 treated, in 18 states; p = 0.59). The reason can be measured. The low point between hotspots is usually a small county with suppressed or zero counts, and about two-thirds of the estimate’s uncertainty is count noise there. Redrawing the counts at random moves the national picture by more than a typical hotspot stands out.</p>
+<p>For anyone using topological methods on small-area health data, that noise floor is a result in its own right: it shows how much signal is there before the analysis starts.</p>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -213,7 +327,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/seth-meyer\.github\.io\/");
+        var filterRegex = new RegExp("https:\/\/seth-meyer\.github\.io");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -541,6 +655,19 @@ ul.task-list li input[type="checkbox"] {
   });
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Seth Meyer · ORCID <a href="https://orcid.org/0009-0005-7062-1114">0009-0005-7062-1114</a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Built with <a href="https://quarto.org">Quarto</a></p>
+</div>
+  </div>
+</footer>
 
 
 

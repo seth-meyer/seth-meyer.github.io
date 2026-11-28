@@ -1,16 +1,191 @@
 [
   {
+    "objectID": "projects/tda-ehe.html",
+    "href": "projects/tda-ehe.html",
+    "title": "TDA-EHE: The Shape of HIV Across U.S. Counties",
+    "section": "",
+    "text": "View the code on GitHub\nAn interactive tool that uses topological data analysis to map HIV hotspots across U.S. counties from 2008 to 2024. It shows how they are arranged, how they connect, and how they change over time, and it tests whether the federal Ending the HIV Epidemic (EHE) initiative changed that structure."
+  },
+  {
+    "objectID": "projects/tda-ehe.html#what-it-is",
+    "href": "projects/tda-ehe.html#what-it-is",
+    "title": "TDA-EHE: The Shape of HIV Across U.S. Counties",
+    "section": "What it is",
+    "text": "What it is\nTDA-EHE is a research pipeline and interactive app built for my dissertation on the EHE initiative. It treats the county HIV diagnosis rate as terrain over the map. Peaks are hotspots. A peak’s prominence is how far it rises above the lowest point you have to cross to reach higher ground."
+  },
+  {
+    "objectID": "projects/tda-ehe.html#how-it-is-built",
+    "href": "projects/tda-ehe.html#how-it-is-built",
+    "title": "TDA-EHE: The Shape of HIV Across U.S. Counties",
+    "section": "How it is built",
+    "text": "How it is built\n\nData\n\nPublic CDC AtlasPlus county counts of HIV diagnoses and prevalence (ages 13+), plus Census county boundaries. Diagnoses are not new infections: they move with testing as well as with transmission.\n\nSmoothing\n\nEmpirical-Bayes rates. Counts the CDC suppresses (1–4 cases) are treated as a range, not as zero.\n\nTopology\n\nPersistent homology on the network of neighboring counties, plus merge trees, watershed basins, and hotspot tracking from year to year.\n\nInference\n\nAn event study in R, wild cluster bootstrap p-values, and a second bootstrap that measures how much of the structure is just count noise.\n\nApp\n\nShiny for Python, backed by a tested Python pipeline. Every design decision is logged with its reason."
+  },
+  {
+    "objectID": "projects/tda-ehe.html#what-it-can-do",
+    "href": "projects/tda-ehe.html#what-it-can-do",
+    "title": "TDA-EHE: The Shape of HIV Across U.S. Counties",
+    "section": "What it can do",
+    "text": "What it can do\nChoose the nation or any contiguous state, then a year and a smoothing method. Each state includes a ring of neighboring counties so its borders aren’t treated as the edge of the map. From there you can:\n\nclick a hotspot to see its peak and the low point that separates it from higher ground;\nsee which hotspot each county belongs to, including across state lines;\nfollow hotspots as they appear, merge, and disappear over time;\noverlay the counties EHE designated;\ncheck, year by year, how much of the data is published, zero, or suppressed."
+  },
+  {
+    "objectID": "projects/tda-ehe.html#why-it-matters",
+    "href": "projects/tda-ehe.html#why-it-matters",
+    "title": "TDA-EHE: The Shape of HIV Across U.S. Counties",
+    "section": "Why it matters",
+    "text": "Why it matters\nA standard map ranks counties by how high their rates are. Prominence ranks them by how much they stand out from their surroundings, which is a different question. The results show which EHE counties are hotspots in their own right and which sit on the slopes of a neighbor’s hotspot."
+  },
+  {
+    "objectID": "projects/tda-ehe.html#what-it-finds-and-its-limits",
+    "href": "projects/tda-ehe.html#what-it-finds-and-its-limits",
+    "title": "TDA-EHE: The Shape of HIV Across U.S. Counties",
+    "section": "What it finds, and its limits",
+    "text": "What it finds, and its limits\nAn event study of prominence finds no detectable change after 2020 (453 hotspot pairs, 29 treated, in 18 states; p = 0.59). The reason can be measured. The low point between hotspots is usually a small county with suppressed or zero counts, and about two-thirds of the estimate’s uncertainty is count noise there. Redrawing the counts at random moves the national picture by more than a typical hotspot stands out.\nFor anyone using topological methods on small-area health data, that noise floor is a result in its own right: it shows how much signal is there before the analysis starts."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Seth Meyer",
     "section": "",
-    "text": "Hi mom!"
+    "text": "I’m a PhD candidate in economics at the University of Wisconsin–Milwaukee, working in health economics, public economics, and econometrics.\n\nMy dissertation studies county-level HIV surveillance and federal HIV prevention funding in the United States. Alongside the papers I build open, reproducible research software. stif-app tests whether county STI rates show where diagnosed HIV burden is concentrated. TDA-EHE uses topological data analysis to map HIV hotspots across U.S. counties and to test whether the federal Ending the HIV Epidemic initiative changed them.\nBefore graduate school I spent ten years in bank risk and BSA/AML compliance, including directing programs at two community banks.\n\n\nInterests\n\nHealth economics\nPublic economics\nEconometrics and forecasting\nHIV and STI surveillance\n\n\n\nEducation\nPhD, Economics · expected 2030 University of Wisconsin–Milwaukee\nMA, Economics · 2026 University of Wisconsin–Milwaukee\nBS, Mathematics · 2015 Minnesota State University Moorhead"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "Research.html",
+    "href": "Research.html",
+    "title": "Research",
     "section": "",
-    "text": "About this site"
+    "text": "I study county-level HIV surveillance and federal HIV prevention funding in the United States, using panel econometrics, forecasting, and topological data analysis. My advisor is Scott J. Adams."
+  },
+  {
+    "objectID": "Research.html#work-in-progress",
+    "href": "Research.html#work-in-progress",
+    "title": "Research",
+    "section": "Work in progress",
+    "text": "Work in progress\n\nUsing County-Level STI Surveillance to Characterize HIV Burden: A Regional Index for California and Florida\nI build a regional index from county chlamydia, gonorrhea, and primary and secondary syphilis rates to test whether bacterial STI surveillance can show where diagnosed HIV burden sits across counties in California and Florida (2008–2024). Using a county-year panel built from CDC AtlasPlus data, I estimate region-by-disease specifications with year fixed effects, CR2 cluster-robust inference, and multiple imputation for suppressed HIV counts. STI indices mark between-county differences in HIV burden but do not improve forecasts.\nThe analysis runs in stif-app, which extends it to other states and produces matching R and Python replication scripts.\n\n\nFederal HIV Prevention Funding and HIV Outcomes: Evidence from CDC PS21-2102 in Los Angeles County, CA"
+  },
+  {
+    "objectID": "Research.html#research-software",
+    "href": "Research.html#research-software",
+    "title": "Research",
+    "section": "Research software",
+    "text": "Research software\n\nstif-app\n\nA Shiny for Python app that tests, state by state, whether county STI rates show where diagnosed HIV burden is concentrated.\n\nTDA-EHE\n\nTopological data analysis of county HIV hotspots from 2008 to 2024, and a test of whether the Ending the HIV Epidemic initiative changed their structure. Working results, not peer reviewed."
+  },
+  {
+    "objectID": "Research.html#data",
+    "href": "Research.html#data",
+    "title": "Research",
+    "section": "Data",
+    "text": "Data\nMost of this work uses county-level surveillance data from CDC’s NCHHSTP AtlasPlus, alongside population figures from the Census and the American Community Survey."
+  },
+  {
+    "objectID": "Research.html#elsewhere",
+    "href": "Research.html#elsewhere",
+    "title": "Research",
+    "section": "Elsewhere",
+    "text": "Elsewhere\n\nORCID: 0009-0005-7062-1114\nCode: github.com/seth-meyer"
+  },
+  {
+    "objectID": "CV.html",
+    "href": "CV.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Download PDF   meyer542@uwm.edu · LinkedIn · ORCID 0009-0005-7062-1114\nEconomics PhD candidate (health, public economics, econometrics) studying county-level HIV surveillance and federal HIV prevention funding. Ten years in bank risk and BSA/AML compliance, including directing programs at two community banks."
+  },
+  {
+    "objectID": "CV.html#education",
+    "href": "CV.html#education",
+    "title": "Curriculum Vitae",
+    "section": "Education",
+    "text": "Education\n\nPhD, Economics · University of Wisconsin–Milwaukee · expected 2030\n\nPassed qualifying exams June 2026. Advisor: Scott J. Adams.\n\nMA, Economics · University of Wisconsin–Milwaukee · 2026\n\nCertificate in Applied Econometrics and Data Analysis.\n\n\nBS, Mathematics · Minnesota State University Moorhead · 2015"
+  },
+  {
+    "objectID": "CV.html#research-in-progress",
+    "href": "CV.html#research-in-progress",
+    "title": "Curriculum Vitae",
+    "section": "Research in progress",
+    "text": "Research in progress\n\nUsing County-Level STI Surveillance to Characterize HIV Burden: A Regional Index for California and Florida. Details\nFederal HIV Prevention Funding and HIV Outcomes: Evidence from CDC PS21-2102 in Los Angeles County, CA.\n\nResearch software: stif-app, TDA-EHE."
+  },
+  {
+    "objectID": "CV.html#teaching",
+    "href": "CV.html#teaching",
+    "title": "Curriculum Vitae",
+    "section": "Teaching",
+    "text": "Teaching\n\nGraduate Teaching Assistant · Department of Economics, University of Wisconsin–Milwaukee · 2025–present\n\nInstructor, Economics 110 (Economics of Personal Finance): Fall 2026, Spring 2027.\n\n\nTA, Economics 104 (Principles of Macroeconomics): Fall 2025, Spring 2026."
+  },
+  {
+    "objectID": "CV.html#professional-experience",
+    "href": "CV.html#professional-experience",
+    "title": "Curriculum Vitae",
+    "section": "Professional experience",
+    "text": "Professional experience\n\nBSA/AML Officer · Community State Bank (Union Grove, WI); State Bank of Lake Park (Lake Park, MN) · 2021–2024\n\nDirected BSA/AML and audit programs across two community banks, reporting to executives, boards, and federal regulators (FDIC). Led responses to state and federal examinations and rebuilt internal-control and audit frameworks.\n\nFraud Prevention Associate · Bank of the West (Fargo, ND) · 2016–2020\n\nBuilt tools that saved the team 70 hours of data entry a month (2017 Banking Service Group Hero Award). Reviewed high-risk alerts across online banking, ACH, Zelle, and mobile channels.\n\nCustomer Service Representative and Team Lead · Bank of the West (Fargo, ND) · 2014–2016\n\nPromoted to team lead, coaching agents and resolving escalated complaints."
+  },
+  {
+    "objectID": "CV.html#skills",
+    "href": "CV.html#skills",
+    "title": "Curriculum Vitae",
+    "section": "Skills",
+    "text": "Skills\n\nLanguages and tools\n\nR, Python, Git, LaTeX, JupyterLab\n\nEconometrics and causal inference\n\nPanel data and fixed effects, difference-in-differences, instrumental variables, time series, forecasting\n\nMachine learning\n\nLASSO, ridge, random forests, scikit-learn, NumPy, PyTorch, TensorFlow"
+  },
+  {
+    "objectID": "Projects.html",
+    "href": "Projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "TDA-EHE: The Shape of HIV Across U.S. Counties\n\n\n\nHIV\n\ntopology\n\nEHE\n\nShiny\n\n\n\nTopological data analysis of county HIV hotspots, 2008–2024, and a test of whether the Ending the HIV Epidemic initiative changed them.\n\n\n\n\n\n\n\n\n\n\n\n\nstif-app: STI Forecasting\n\n\n\nHIV\n\nSTIs\n\neconometrics\n\nforecasting\n\nShiny\n\n\n\nA Shiny for Python app that tests, state by state, whether county STI rates show where diagnosed HIV burden is concentrated.\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "Teaching.html",
+    "href": "Teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "I teach in the Department of Economics at the University of Wisconsin–Milwaukee."
+  },
+  {
+    "objectID": "Teaching.html#instructor",
+    "href": "Teaching.html#instructor",
+    "title": "Teaching",
+    "section": "Instructor",
+    "text": "Instructor\n\nEconomics 110: Economics of Personal Finance\nFall 2026, Spring 2027"
+  },
+  {
+    "objectID": "Teaching.html#teaching-assistant",
+    "href": "Teaching.html#teaching-assistant",
+    "title": "Teaching",
+    "section": "Teaching assistant",
+    "text": "Teaching assistant\n\nEconomics 104: Principles of Macroeconomics\nFall 2025, Spring 2026"
+  },
+  {
+    "objectID": "projects/sti-forecasting.html",
+    "href": "projects/sti-forecasting.html",
+    "title": "stif-app: STI Forecasting",
+    "section": "",
+    "text": "View the code on GitHub"
+  },
+  {
+    "objectID": "projects/sti-forecasting.html#what-it-is",
+    "href": "projects/sti-forecasting.html#what-it-is",
+    "title": "stif-app: STI Forecasting",
+    "section": "What it is",
+    "text": "What it is\nstif-app is a Shiny for Python application for analyzing sexually transmitted infections (STIs) and HIV at the county level across the United States. It runs the analysis behind the first paper of my dissertation. That paper asks whether county STI rates, which are reported far more completely than HIV counts, can show where diagnosed HIV burden is concentrated. The app takes that analysis beyond California to other states."
+  },
+  {
+    "objectID": "projects/sti-forecasting.html#how-it-is-built",
+    "href": "projects/sti-forecasting.html#how-it-is-built",
+    "title": "stif-app: STI Forecasting",
+    "section": "How it is built",
+    "text": "How it is built\nThe app combines three earlier projects:\n\nthe original STI Index analysis for California, written in R;\na county-level forecaster from a graduate machine-learning course;\na population and Ending the HIV Epidemic dashboard.\n\nIt uses CDC AtlasPlus county data for all 50 states and DC: HIV diagnoses and prevalence for 2008–2024, and chlamydia, gonorrhea, and primary and secondary syphilis for 2000–2023. Population figures come from AtlasPlus, the 2020 Census, and the American Community Survey.\nA test suite checks the statistics against independent implementations. The app reproduces the original California results to about eight decimal places."
+  },
+  {
+    "objectID": "projects/sti-forecasting.html#what-it-can-do",
+    "href": "projects/sti-forecasting.html#what-it-can-do",
+    "title": "stif-app: STI Forecasting",
+    "section": "What it can do",
+    "text": "What it can do\n\nBuild a regional STI index\n\nEach county’s rate is measured against its region’s mean in a base year. Users draw the regions themselves and can turn on population weighting.\n\nEstimate the HIV–STI relationship\n\nFor each state it runs 24 regressions (4 regions × 2 HIV measures × 3 STIs) with year fixed effects and county-clustered inference, using either a wild cluster bootstrap or CR2 standard errors. Placebo tests and robustness checks are included.\n\nTest prediction\n\nIt checks whether last year’s STI index predicts a county’s HIV rate better than simply carrying last year’s rate forward.\n\nForecast\n\nIt produces one-year-ahead county forecasts with ridge, LASSO, and elastic net, along with back-tests, prediction intervals, and spatial diagnostics (Moran’s I, LISA).\n\nHandle suppressed data openly\n\nIt records whether each county-year value was reported, zero, suppressed, or unavailable. Suppressed HIV counts can be excluded, or filled in within their known range of 1 to 4 cases.\n\nReport everything\n\nEach run produces a PDF that records its full configuration, the figures and tables as files, and standalone R and Python scripts that reproduce the results without the app."
+  },
+  {
+    "objectID": "projects/sti-forecasting.html#why-it-matters",
+    "href": "projects/sti-forecasting.html#why-it-matters",
+    "title": "stif-app: STI Forecasting",
+    "section": "Why it matters",
+    "text": "Why it matters\nSmall counties often have their HIV counts suppressed, while their STI surveillance is much more complete. If STI rates track where HIV burden sits, health departments have a fuller map to work from. stif-app makes that question testable state by state. It also makes every answer checkable: each result carries its configuration, and anyone can rerun it in R or Python.\n\n\n\n\n\n\nNoteScope\n\n\n\nstif-app describes associations, not causes. It does not estimate the effect of any program, and HIV diagnoses reflect testing as well as transmission."
   }
 ]
