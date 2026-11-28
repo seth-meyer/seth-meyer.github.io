@@ -3,7 +3,7 @@ title: "Curriculum Vitae"
 toc: true
 ---
 
-[Download PDF](files/Seth-Meyer-CV.pdf){.btn .btn-primary} &nbsp; [meyer542@uwm.edu](mailto:meyer542@uwm.edu) · [LinkedIn](https://www.linkedin.com/in/sethjcmeyer/) · ORCID [0009-0005-7062-1114](https://orcid.org/0009-0005-7062-1114)
+[Download PDF](files/Seth-Meyer-CV.pdf){.btn .btn-primary} &nbsp; [meyer542@uwm.edu](mailto:meyer542@uwm.edu) · [LinkedIn](https://www.linkedin.com/in/sethjcmeyer/)
 
 Economics PhD candidate (health, public economics, econometrics) studying county-level HIV surveillance and federal HIV prevention funding. Ten years in bank risk and BSA/AML compliance, including directing programs at two community banks.
 
