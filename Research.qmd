@@ -13,7 +13,7 @@ My advisor is [Scott J. Adams](https://sites.uwm.edu/sjadams/).
 
 I build a regional index from county chlamydia, gonorrhea, and primary and secondary syphilis rates to test whether bacterial STI surveillance can show where diagnosed HIV burden sits across counties in California and Florida (2008–2024). Using a county-year panel built from CDC AtlasPlus data, I estimate region-by-disease specifications with year fixed effects, CR2 cluster-robust inference, and multiple imputation for suppressed HIV counts. STI indices mark between-county differences in HIV burden but do not improve forecasts.
 
-The analysis runs in [Shiny HIV Econometrics](projects/shiny-hiv.qmd), which extends it to other states and produces matching R and Python replication scripts.
+The analysis runs in [Shiny HIV](projects/shiny-hiv.qmd), which extends it to other states and produces matching R and Python replication scripts.
 :::
 
 ::: {.area .rust}
@@ -24,7 +24,7 @@ I estimate the effect of the CDC's PS21-2102 HIV-prevention funding in Los Angel
 
 ## Research software
 
-[Shiny HIV Econometrics](projects/shiny-hiv.qmd)
+[Shiny HIV](projects/shiny-hiv.qmd)
 : A Shiny for Python app that tests, state by state, whether county STI rates show where diagnosed HIV burden is concentrated. [Open the app](https://01a2296c-ee52-0c0f-8c15-771fedda149a.share.connect.posit.cloud/).
 
 [Shiny TDA](projects/shiny-tda.qmd)
