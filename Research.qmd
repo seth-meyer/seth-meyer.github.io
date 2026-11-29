@@ -4,7 +4,7 @@ title: "Research"
 
 I study county-level HIV surveillance and federal HIV prevention funding in the United States, using panel econometrics, forecasting, and topological data analysis. My advisor is Scott J. Adams.
 
-## Work in progress
+## Works in progress
 
 ::: {.area}
 ### Using County-Level STI Surveillance to Characterize HIV Burden: A Regional Index for California and Florida
@@ -16,6 +16,8 @@ The analysis runs in [Shiny AP Econometrics](projects/sti-forecasting.qmd), whic
 
 ::: {.area .rust}
 ### Federal HIV Prevention Funding and HIV Outcomes: Evidence from CDC PS21-2102 in Los Angeles County, CA
+
+I estimate the effect of the CDC's PS21-2102 HIV-prevention funding in Los Angeles County. Funding was received separately by five federally qualified health centers and one community-based organization. Using a dose-response design that separates PS21-2102 from Ryan White funding, I examine whether the type of organization delivering testing, PrEP, and viral-suppression services shapes the return on federal HIV-prevention dollars.
 :::
 
 ## Research software

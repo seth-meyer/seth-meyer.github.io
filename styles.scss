@@ -49,6 +49,14 @@ h2 {
   }
 }
 
+@media (max-width: 991.98px) {
+  div.quarto-about-trestles .about-entity {
+    .about-image { width: 9em !important; }
+    .about-links { flex-direction: row; flex-wrap: wrap; gap: .5em; padding-bottom: 1em; }
+    .about-link  { font-size: .9em; padding: .3em .8em; }
+  }
+}
+
 .lede {
   font-size: 1.2rem;
   line-height: 1.6;

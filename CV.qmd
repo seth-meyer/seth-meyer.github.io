@@ -1,53 +1,84 @@
 ---
 title: "Curriculum Vitae"
 toc: true
+toc-depth: 2
 ---
 
-[Download PDF](files/Seth-Meyer-CV.pdf){.btn .btn-primary} &nbsp; [meyer542@uwm.edu](mailto:meyer542@uwm.edu) · [LinkedIn](https://www.linkedin.com/in/sethjcmeyer/)
+[Download PDF](files/CV-Seth-Meyer-Academic.pdf){.btn .btn-primary}
 
-Economics PhD candidate (health, public economics, econometrics) studying county-level HIV surveillance and federal HIV prevention funding. Ten years in bank risk and BSA/AML compliance, including directing programs at two community banks.
+Department of Economics, University of Wisconsin–Milwaukee, Milwaukee, Wisconsin<br>
+[meyer542@uwm.edu](mailto:meyer542@uwm.edu) · [LinkedIn](https://www.linkedin.com/in/sethjcmeyer/)
 
 ## Education
 
 **PhD, Economics** · University of Wisconsin–Milwaukee · expected 2030
-: Passed qualifying exams June 2026. Advisor: Scott J. Adams.
+: Qualifying examinations passed June 2026. Advisor: Scott J. Adams.
 
 **MA, Economics** · University of Wisconsin–Milwaukee · 2026
 : Certificate in Applied Econometrics and Data Analysis.
 
 **BS, Mathematics** · Minnesota State University Moorhead · 2015
 
-## Research in progress
+## Research fields
 
-- *Using County-Level STI Surveillance to Characterize HIV Burden: A Regional Index for California and Florida.* [Details](Research.qmd)
-- *Federal HIV Prevention Funding and HIV Outcomes: Evidence from CDC PS21-2102 in Los Angeles County, CA.*
+Health economics, public economics, econometrics
 
-Research software: [Shiny AP Econometrics](projects/sti-forecasting.qmd), [Shiny TDA](projects/tda-ehe.qmd).
+## Works in progress
 
-## Teaching
+*Using County-Level STI Surveillance to Characterize HIV Burden: A Regional Index for California and Florida*
+: I build a regional index from county chlamydia, gonorrhea, and primary and secondary syphilis rates to test whether bacterial STI surveillance can show where diagnosed HIV burden sits across counties in California and Florida (2008–2024). Using a county-year panel built from CDC AtlasPlus data, I estimate region-by-disease specifications with year fixed effects, CR2 cluster-robust inference, and multiple imputation for suppressed HIV counts. STI indices mark between-county differences in HIV burden but do not improve forecasts.
 
-**Graduate Teaching Assistant** · Department of Economics, University of Wisconsin–Milwaukee · 2025–present
-: Instructor, Economics 110 (Economics of Personal Finance): Fall 2026, Spring 2027.
-: TA, Economics 104 (Principles of Macroeconomics): Fall 2025, Spring 2026.
+*Federal HIV Prevention Funding and HIV Outcomes: Evidence from CDC PS21-2102 in Los Angeles County, CA*
+: I estimate the effect of the CDC's PS21-2102 HIV-prevention funding in Los Angeles County. Funding was received separately by five federally qualified health centers and one community-based organization. Using a dose-response design that separates PS21-2102 from Ryan White funding, I examine whether the type of organization delivering testing, PrEP, and viral-suppression services shapes the return on federal HIV-prevention dollars.
+
+## Research software
+
+**[Shiny TDA: The Shape of HIV Across the United States](projects/tda-ehe.qmd)** · 2026
+: *Shiny for Python, R* · GitHub: [TDA-EHE](https://github.com/seth-meyer/TDA-EHE)
+: Built a tested Python pipeline and Shiny for Python app that applies persistent homology to U.S. county HIV diagnosis rates (2008–2024), mapping hotspot prominence, basins, and merge trees. Found no detectable post-2020 change under the Ending the HIV Epidemic initiative (event study of 453 hotspot pairs, p = 0.59) and traced about two-thirds of the variance to count noise.
+
+**[Shiny AP Econometrics](projects/sti-forecasting.qmd)** · 2026
+: *Shiny for Python, R* · GitHub: [US-STI-Econometrics-Dashboard](https://github.com/seth-meyer/US-STI-Econometrics-Dashboard)
+: Generalized the dissertation's California STI index to any U.S. state with CDC AtlasPlus county data: regressions of HIV on STI rates with fixed effects, CR2 and wild cluster bootstrap inference. Added multiple imputation of suppressed counts, Ridge/LASSO/elastic-net county forecasts, and reports that ship standalone R and Python replication scripts, verified by a pytest suite.
+
+## Teaching experience
+
+University of Wisconsin–Milwaukee, Department of Economics
+
+- *Instructor:* Economics of Personal Finance · Fall 2026, Spring 2027
+- *Teaching Assistant:* Principles of Macroeconomics · Fall 2025, Spring 2026
 
 ## Professional experience
 
-**BSA/AML Officer** · Community State Bank (Union Grove, WI); State Bank of Lake Park (Lake Park, MN) · 2021–2024
-: Directed BSA/AML and audit programs across two community banks, reporting to executives, boards, and federal regulators (FDIC). Led responses to state and federal examinations and rebuilt internal-control and audit frameworks.
+**Bank Secrecy Act/Anti-Money Laundering (BSA/AML) Officer** · 2021–2024<br>
+*Community State Bank (Union Grove, WI); State Bank of Lake Park (Lake Park, MN)*
 
-**Fraud Prevention Associate** · Bank of the West (Fargo, ND) · 2016–2020
-: Built tools that saved the team 70 hours of data entry a month (2017 Banking Service Group Hero Award). Reviewed high-risk alerts across online banking, ACH, Zelle, and mobile channels.
+- Directed BSA/AML and audit programs across two community banks — risk assessments, suspicious activity monitoring, regulatory filings, and special investigations — reporting to the C-suite, boards, and federal regulators (FDIC).
+- Organized and conducted responses to state and federal regulatory examinations, including cybersecurity preparedness, deposit and loan compliance, and operations.
+- Examined consumer lending bank compliance policy (FCRA, Fair Lending, MLA) and deposit (Reg CC). Built and overhauled internal-control and audit frameworks.
 
-**Customer Service Representative and Team Lead** · Bank of the West (Fargo, ND) · 2014–2016
-: Promoted to team lead, coaching agents and resolving escalated complaints.
+**Fraud Prevention Associate** · 2016–2020<br>
+*Bank of the West (Fargo, ND)*
+
+- Developed and deployed customized tools designed to increase efficiency and reduce error in data-entry tasks, saving 70 hours of labor monthly across the team; received the 2017 Banking Service Group Hero Award.
+- Identified, escalated, and prevented fraud across online banking, ACH, Zelle, and mobile platforms by reviewing high-risk alerts and transactions.
+- Collaborated with fraud-prevention teams to refine monitoring systems and strengthen detection of emerging threats in digital banking channels.
+
+**Customer Service Representative & Team Lead** · 2014–2016<br>
+*Bank of the West (Fargo, ND)*
+
+- Handled 80+ calls daily on balances, disputes, and fraud escalations; promoted to team lead, coaching agents through difficult calls and resolving escalated complaints.
 
 ## Skills
 
-Languages and tools
+Programming and tools
 : R, Python, Git, LaTeX, JupyterLab
 
 Econometrics and causal inference
-: Panel data and fixed effects, difference-in-differences, instrumental variables, time series, forecasting
+: Panel data/fixed effects, DiD, IV, time series, forecasting
 
 Machine learning
-: LASSO, ridge, random forests, scikit-learn, NumPy, PyTorch, TensorFlow
+: LASSO, Ridge, random forests, scikit-learn, NumPy, PyTorch, TensorFlow
+
+Languages
+: English (native), French (advanced)
