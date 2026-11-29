@@ -6,9 +6,8 @@ image: images/shiny-tda.svg
 date-modified: last-modified
 ---
 
-<!-- After the Posit Connect Cloud deploy, replace APP_URL and uncomment the first button (and the embed below).
-[Open the app](APP_URL){.btn .btn-primary} -->
-[View the code on GitHub](https://github.com/seth-meyer/Shiny-TDA){.btn .btn-primary}
+[Open the app](https://01a2296d-9a8e-4945-0db3-c7cd10cc256e.share.connect.posit.cloud/){.btn .btn-primary}
+[View the code on GitHub](https://github.com/seth-meyer/Shiny-TDA){.btn .btn-outline-primary}
 
 ::: {.callout-warning title="Working results"}
 Research software, v1 (November 2026). These are working results and have not been peer reviewed.
@@ -63,7 +62,7 @@ For anyone using topological methods on small-area health data, that noise floor
 |---|---|
 | App version | Shiny-TDA 0.0.1 (research software v1) |
 | Data release | `shiny-tda` v1.0.0 (2,115 files, 209 MB; checksums, schemas and row counts in its manifest) |
-| Hosting | Posit Connect Cloud (app) · Cloudflare R2 (data, read-only) |
+| Hosting | [Posit Connect Cloud](https://01a2296d-9a8e-4945-0db3-c7cd10cc256e.share.connect.posit.cloud/) (app) · Cloudflare R2 (data, read-only) |
 | Source code | [github.com/seth-meyer/Shiny-TDA](https://github.com/seth-meyer/Shiny-TDA) (code MIT; derived data CC BY 4.0) |
 
 The app shows the data release it is reading in its sidebar.
@@ -72,6 +71,7 @@ The app shows the data release it is reading in its sidebar.
 
 **Cite as:** Meyer, S. (2026). *Shiny TDA: The Shape of HIV Across the United States* (v1, data release shiny-tda v1.0.0) [Software and data]. https://github.com/seth-meyer/Shiny-TDA
 
-<!-- Embedding (once Connect Cloud allows framing; keep the full-screen link above either way):
-<iframe src="APP_URL" title="Shiny TDA" style="width:100%; height:85vh; border:0;" loading="lazy"></iframe>
+<!-- Embedding: Connect Cloud allows framing (checked 2026-11-29: no X-Frame-Options or CSP frame-ancestors on the
+app URL). Left off on purpose: every page view would start an app session on the Free plan. To embed, uncomment:
+<iframe src="https://01a2296d-9a8e-4945-0db3-c7cd10cc256e.share.connect.posit.cloud/" title="Shiny TDA" style="width:100%; height:85vh; border:0;" loading="lazy"></iframe>
 -->

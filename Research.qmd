@@ -25,10 +25,10 @@ I estimate the effect of the CDC's PS21-2102 HIV-prevention funding in Los Angel
 ## Research software
 
 [Shiny HIV Econometrics](projects/shiny-hiv.qmd)
-: A Shiny for Python app that tests, state by state, whether county STI rates show where diagnosed HIV burden is concentrated.
+: A Shiny for Python app that tests, state by state, whether county STI rates show where diagnosed HIV burden is concentrated. [Open the app](https://01a2296c-ee52-0c0f-8c15-771fedda149a.share.connect.posit.cloud/).
 
 [Shiny TDA](projects/shiny-tda.qmd)
-: Topological data analysis of county HIV hotspots from 2008 to 2024, and a test of whether the [Ending the HIV Epidemic](https://www.hiv.gov/federal-response/ending-the-hiv-epidemic/overview) initiative changed their structure. Working results, not peer reviewed.
+: Topological data analysis of county HIV hotspots from 2008 to 2024, and a test of whether the [Ending the HIV Epidemic](https://www.hiv.gov/federal-response/ending-the-hiv-epidemic/overview) initiative changed their structure. Working results, not peer reviewed. [Open the app](https://01a2296d-9a8e-4945-0db3-c7cd10cc256e.share.connect.posit.cloud/).
 
 ## Data
 
