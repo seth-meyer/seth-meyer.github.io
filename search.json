@@ -4,7 +4,7 @@
     "href": "projects/shiny-tda.html",
     "title": "Shiny TDA: The Shape of HIV Across the United States",
     "section": "",
-    "text": "View the code on GitHub\nAn interactive tool that uses topological data analysis to map HIV hotspots across U.S. counties from 2008 to 2024. It shows how they are arranged, how they connect, and how they change over time, and it tests whether the federal Ending the HIV Epidemic (EHE) initiative changed that structure."
+    "text": "Open the app View the code on GitHub\nAn interactive tool that uses topological data analysis to map HIV hotspots across U.S. counties from 2008 to 2024. It shows how they are arranged, how they connect, and how they change over time, and it tests whether the federal Ending the HIV Epidemic (EHE) initiative changed that structure."
   },
   {
     "objectID": "projects/shiny-tda.html#what-it-is",
@@ -74,7 +74,7 @@
     "href": "Research.html#research-software",
     "title": "Research",
     "section": "Research software",
-    "text": "Research software\n\nShiny HIV Econometrics\n\nA Shiny for Python app that tests, state by state, whether county STI rates show where diagnosed HIV burden is concentrated.\n\nShiny TDA\n\nTopological data analysis of county HIV hotspots from 2008 to 2024, and a test of whether the Ending the HIV Epidemic initiative changed their structure. Working results, not peer reviewed."
+    "text": "Research software\n\nShiny HIV Econometrics\n\nA Shiny for Python app that tests, state by state, whether county STI rates show where diagnosed HIV burden is concentrated. Open the app.\n\nShiny TDA\n\nTopological data analysis of county HIV hotspots from 2008 to 2024, and a test of whether the Ending the HIV Epidemic initiative changed their structure. Working results, not peer reviewed. Open the app."
   },
   {
     "objectID": "Research.html#data",
@@ -179,7 +179,7 @@
     "href": "projects/shiny-hiv.html",
     "title": "Shiny HIV Econometrics",
     "section": "",
-    "text": "View the code on GitHub"
+    "text": "Open the app View the code on GitHub"
   },
   {
     "objectID": "projects/shiny-hiv.html#what-it-is",

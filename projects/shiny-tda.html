@@ -193,9 +193,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<!-- After the Posit Connect Cloud deploy, replace APP_URL and uncomment the first button (and the embed below).
-[Open the app](APP_URL){.btn .btn-primary} -->
-<p><a href="https://github.com/seth-meyer/Shiny-TDA" class="btn btn-primary">View the code on GitHub</a></p>
+<p><a href="https://01a2296d-9a8e-4945-0db3-c7cd10cc256e.share.connect.posit.cloud/" class="btn btn-primary">Open the app</a> <a href="https://github.com/seth-meyer/Shiny-TDA" class="btn btn-outline-primary">View the code on GitHub</a></p>
 <div class="callout callout-style-default callout-warning callout-titled" title="Working results">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -273,7 +271,7 @@ Shiny for Python, backed by a tested Python pipeline. Every design decision is l
 </tr>
 <tr class="odd">
 <td>Hosting</td>
-<td>Posit Connect Cloud (app) · Cloudflare R2 (data, read-only)</td>
+<td><a href="https://01a2296d-9a8e-4945-0db3-c7cd10cc256e.share.connect.posit.cloud/">Posit Connect Cloud</a> (app) · Cloudflare R2 (data, read-only)</td>
 </tr>
 <tr class="even">
 <td>Source code</td>
@@ -284,8 +282,9 @@ Shiny for Python, backed by a tested Python pipeline. Every design decision is l
 <p>The app shows the data release it is reading in its sidebar.</p>
 <p><strong>Data sources.</strong> CDC NCHHSTP <a href="https://www.cdc.gov/nchhstp/atlas/">AtlasPlus</a> county HIV diagnoses and prevalence (ages 13+), 2008–2024; U.S. Census Bureau TIGER/Line and cartographic boundary files (2020; 2024 for Connecticut’s planning regions), the 2025 county adjacency file and the Vintage 2020 population estimates; the HHS/HIV.gov list of Ending the HIV Epidemic Phase 1 jurisdictions (2019).</p>
 <p><strong>Cite as:</strong> Meyer, S. (2026). <em>Shiny TDA: The Shape of HIV Across the United States</em> (v1, data release shiny-tda v1.0.0) [Software and data]. https://github.com/seth-meyer/Shiny-TDA</p>
-<!-- Embedding (once Connect Cloud allows framing; keep the full-screen link above either way):
-<iframe src="APP_URL" title="Shiny TDA" style="width:100%; height:85vh; border:0;" loading="lazy"></iframe>
+<!-- Embedding: Connect Cloud allows framing (checked 2026-11-29: no X-Frame-Options or CSP frame-ancestors on the
+app URL). Left off on purpose: every page view would start an app session on the Free plan. To embed, uncomment:
+<iframe src="https://01a2296d-9a8e-4945-0db3-c7cd10cc256e.share.connect.posit.cloud/" title="Shiny TDA" style="width:100%; height:85vh; border:0;" loading="lazy"></iframe>
 -->
 
 
