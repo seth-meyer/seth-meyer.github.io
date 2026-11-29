@@ -46,7 +46,7 @@
     "href": "index.html",
     "title": "Seth Meyer",
     "section": "",
-    "text": "I’m a PhD candidate in economics at the University of Wisconsin–Milwaukee, working in health economics, public economics, and econometrics.\n\nMy dissertation studies county-level HIV surveillance and federal HIV prevention funding in the United States. Alongside the papers I build open, reproducible research software. stif-app tests whether county STI rates show where diagnosed HIV burden is concentrated. TDA-EHE uses topological data analysis to map HIV hotspots across U.S. counties and to test whether the federal Ending the HIV Epidemic initiative changed them.\nBefore graduate school I spent ten years in bank risk and BSA/AML compliance, including directing programs at two community banks.\n\n\nInterests\n\nHealth economics\nPublic economics\nEconometrics and forecasting\nHIV and STI surveillance\n\n\n\nEducation\nPhD, Economics · expected 2030 University of Wisconsin–Milwaukee\nMA, Economics · 2026 University of Wisconsin–Milwaukee\nBS, Mathematics · 2015 Minnesota State University Moorhead"
+    "text": "I’m a PhD candidate in economics at the University of Wisconsin–Milwaukee, working in health economics, public economics, and econometrics.\n\nMy dissertation studies county-level HIV surveillance and federal HIV prevention funding in the United States. Alongside the papers I build open, reproducible research software. The US HIV/STI Econometrics Dashboard tests whether county STI rates show where diagnosed HIV burden is concentrated. TDA-EHE uses topological data analysis to map HIV hotspots across U.S. counties and to test whether the federal Ending the HIV Epidemic initiative changed them.\nBefore graduate school I spent ten years in bank risk and BSA/AML compliance, including directing programs at two community banks.\n\n\nInterests\n\nHealth economics\nPublic economics\nEconometrics and forecasting\nHIV and STI surveillance\n\n\n\nEducation\nPhD, Economics · expected 2030 University of Wisconsin–Milwaukee\nMA, Economics · 2026 University of Wisconsin–Milwaukee\nBS, Mathematics · 2015 Minnesota State University Moorhead"
   },
   {
     "objectID": "Research.html",
@@ -60,14 +60,14 @@
     "href": "Research.html#work-in-progress",
     "title": "Research",
     "section": "Work in progress",
-    "text": "Work in progress\n\nUsing County-Level STI Surveillance to Characterize HIV Burden: A Regional Index for California and Florida\nI build a regional index from county chlamydia, gonorrhea, and primary and secondary syphilis rates to test whether bacterial STI surveillance can show where diagnosed HIV burden sits across counties in California and Florida (2008–2024). Using a county-year panel built from CDC AtlasPlus data, I estimate region-by-disease specifications with year fixed effects, CR2 cluster-robust inference, and multiple imputation for suppressed HIV counts. STI indices mark between-county differences in HIV burden but do not improve forecasts.\nThe analysis runs in stif-app, which extends it to other states and produces matching R and Python replication scripts.\n\n\nFederal HIV Prevention Funding and HIV Outcomes: Evidence from CDC PS21-2102 in Los Angeles County, CA"
+    "text": "Work in progress\n\nUsing County-Level STI Surveillance to Characterize HIV Burden: A Regional Index for California and Florida\nI build a regional index from county chlamydia, gonorrhea, and primary and secondary syphilis rates to test whether bacterial STI surveillance can show where diagnosed HIV burden sits across counties in California and Florida (2008–2024). Using a county-year panel built from CDC AtlasPlus data, I estimate region-by-disease specifications with year fixed effects, CR2 cluster-robust inference, and multiple imputation for suppressed HIV counts. STI indices mark between-county differences in HIV burden but do not improve forecasts.\nThe analysis runs in the US HIV/STI Econometrics Dashboard, which extends it to other states and produces matching R and Python replication scripts.\n\n\nFederal HIV Prevention Funding and HIV Outcomes: Evidence from CDC PS21-2102 in Los Angeles County, CA"
   },
   {
     "objectID": "Research.html#research-software",
     "href": "Research.html#research-software",
     "title": "Research",
     "section": "Research software",
-    "text": "Research software\n\nstif-app\n\nA Shiny for Python app that tests, state by state, whether county STI rates show where diagnosed HIV burden is concentrated.\n\nTDA-EHE\n\nTopological data analysis of county HIV hotspots from 2008 to 2024, and a test of whether the Ending the HIV Epidemic initiative changed their structure. Working results, not peer reviewed."
+    "text": "Research software\n\nUS HIV/STI Econometrics Dashboard\n\nA Shiny for Python app that tests, state by state, whether county STI rates show where diagnosed HIV burden is concentrated.\n\nTDA-EHE\n\nTopological data analysis of county HIV hotspots from 2008 to 2024, and a test of whether the Ending the HIV Epidemic initiative changed their structure. Working results, not peer reviewed."
   },
   {
     "objectID": "Research.html#data",
@@ -102,7 +102,7 @@
     "href": "CV.html#research-in-progress",
     "title": "Curriculum Vitae",
     "section": "Research in progress",
-    "text": "Research in progress\n\nUsing County-Level STI Surveillance to Characterize HIV Burden: A Regional Index for California and Florida. Details\nFederal HIV Prevention Funding and HIV Outcomes: Evidence from CDC PS21-2102 in Los Angeles County, CA.\n\nResearch software: stif-app, TDA-EHE."
+    "text": "Research in progress\n\nUsing County-Level STI Surveillance to Characterize HIV Burden: A Regional Index for California and Florida. Details\nFederal HIV Prevention Funding and HIV Outcomes: Evidence from CDC PS21-2102 in Los Angeles County, CA.\n\nResearch software: US HIV/STI Econometrics Dashboard, TDA-EHE."
   },
   {
     "objectID": "CV.html#teaching",
@@ -130,7 +130,7 @@
     "href": "Projects.html",
     "title": "Projects",
     "section": "",
-    "text": "TDA-EHE: The Shape of HIV Across U.S. Counties\n\n\n\nHIV\n\ntopology\n\nEHE\n\nShiny\n\n\n\nTopological data analysis of county HIV hotspots, 2008–2024, and a test of whether the Ending the HIV Epidemic initiative changed them.\n\n\n\n\n\n\n\n\n\n\n\n\nstif-app: STI Forecasting\n\n\n\nHIV\n\nSTIs\n\neconometrics\n\nforecasting\n\nShiny\n\n\n\nA Shiny for Python app that tests, state by state, whether county STI rates show where diagnosed HIV burden is concentrated.\n\n\n\n\n\nNo matching items"
+    "text": "TDA-EHE: The Shape of HIV Across U.S. Counties\n\n\n\nHIV\n\ntopology\n\nEHE\n\nShiny\n\n\n\nTopological data analysis of county HIV hotspots, 2008–2024, and a test of whether the Ending the HIV Epidemic initiative changed them.\n\n\n\n\n\n\n\n\n\n\n\n\nUS HIV/STI Econometrics Dashboard\n\n\n\nHIV\n\nSTIs\n\neconometrics\n\nforecasting\n\nShiny\n\n\n\nA Shiny for Python app for county-level HIV and STI analysis in any U.S. state: regional STI indexes, HIV–STI regressions, forecasts, and population and EHE dashboards, with…\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "Teaching.html",
@@ -156,36 +156,36 @@
   {
     "objectID": "projects/sti-forecasting.html",
     "href": "projects/sti-forecasting.html",
-    "title": "stif-app: STI Forecasting",
+    "title": "US HIV/STI Econometrics Dashboard",
     "section": "",
     "text": "View the code on GitHub"
   },
   {
     "objectID": "projects/sti-forecasting.html#what-it-is",
     "href": "projects/sti-forecasting.html#what-it-is",
-    "title": "stif-app: STI Forecasting",
+    "title": "US HIV/STI Econometrics Dashboard",
     "section": "What it is",
-    "text": "What it is\nstif-app is a Shiny for Python application for analyzing sexually transmitted infections (STIs) and HIV at the county level across the United States. It runs the analysis behind the first paper of my dissertation. That paper asks whether county STI rates, which are reported far more completely than HIV counts, can show where diagnosed HIV burden is concentrated. The app takes that analysis beyond California to other states."
+    "text": "What it is\nThe US HIV/STI Econometrics Dashboard is a Shiny for Python application for analyzing sexually transmitted infections (STIs) and HIV at the county level across the United States. It runs the analysis behind the first paper of my dissertation. That paper asks whether county STI rates, which are reported far more completely than HIV counts, can show where diagnosed HIV burden is concentrated. The app takes that analysis beyond California to other states."
   },
   {
     "objectID": "projects/sti-forecasting.html#how-it-is-built",
     "href": "projects/sti-forecasting.html#how-it-is-built",
-    "title": "stif-app: STI Forecasting",
+    "title": "US HIV/STI Econometrics Dashboard",
     "section": "How it is built",
     "text": "How it is built\nThe app combines three earlier projects:\n\nthe original STI Index analysis for California, written in R;\na county-level forecaster from a graduate machine-learning course;\na population and Ending the HIV Epidemic dashboard.\n\nIt uses CDC AtlasPlus county data for all 50 states and DC: HIV diagnoses and prevalence for 2008–2024, and chlamydia, gonorrhea, and primary and secondary syphilis for 2000–2023. Population figures come from AtlasPlus, the 2020 Census, and the American Community Survey.\nA test suite checks the statistics against independent implementations. The app reproduces the original California results to about eight decimal places."
   },
   {
     "objectID": "projects/sti-forecasting.html#what-it-can-do",
     "href": "projects/sti-forecasting.html#what-it-can-do",
-    "title": "stif-app: STI Forecasting",
+    "title": "US HIV/STI Econometrics Dashboard",
     "section": "What it can do",
     "text": "What it can do\n\nBuild a regional STI index\n\nEach county’s rate is measured against its region’s mean in a base year. Users draw the regions themselves and can turn on population weighting.\n\nEstimate the HIV–STI relationship\n\nFor each state it runs 24 regressions (4 regions × 2 HIV measures × 3 STIs) with year fixed effects and county-clustered inference, using either a wild cluster bootstrap or CR2 standard errors. Placebo tests and robustness checks are included.\n\nTest prediction\n\nIt checks whether last year’s STI index predicts a county’s HIV rate better than simply carrying last year’s rate forward.\n\nForecast\n\nIt produces one-year-ahead county forecasts with ridge, LASSO, and elastic net, along with back-tests, prediction intervals, and spatial diagnostics (Moran’s I, LISA).\n\nHandle suppressed data openly\n\nIt records whether each county-year value was reported, zero, suppressed, or unavailable. Suppressed HIV counts can be excluded, or filled in within their known range of 1 to 4 cases.\n\nReport everything\n\nEach run produces a PDF that records its full configuration, the figures and tables as files, and standalone R and Python scripts that reproduce the results without the app."
   },
   {
     "objectID": "projects/sti-forecasting.html#why-it-matters",
     "href": "projects/sti-forecasting.html#why-it-matters",
-    "title": "stif-app: STI Forecasting",
+    "title": "US HIV/STI Econometrics Dashboard",
     "section": "Why it matters",
-    "text": "Why it matters\nSmall counties often have their HIV counts suppressed, while their STI surveillance is much more complete. If STI rates track where HIV burden sits, health departments have a fuller map to work from. stif-app makes that question testable state by state. It also makes every answer checkable: each result carries its configuration, and anyone can rerun it in R or Python.\n\n\n\n\n\n\nNoteScope\n\n\n\nstif-app describes associations, not causes. It does not estimate the effect of any program, and HIV diagnoses reflect testing as well as transmission."
+    "text": "Why it matters\nSmall counties often have their HIV counts suppressed, while their STI surveillance is much more complete. If STI rates track where HIV burden sits, health departments have a fuller map to work from. The dashboard makes that question testable state by state. It also makes every answer checkable: each result carries its configuration, and anyone can rerun it in R or Python.\n\n\n\n\n\n\nNoteScope\n\n\n\nThe dashboard describes associations, not causes. It does not estimate the effect of any program, and HIV diagnoses reflect testing as well as transmission."
   }
 ]
