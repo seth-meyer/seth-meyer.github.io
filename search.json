@@ -56,11 +56,11 @@
     "text": "I study county-level HIV surveillance and federal HIV prevention funding in the United States, using panel econometrics, forecasting, and topological data analysis. My advisor is Scott J. Adams."
   },
   {
-    "objectID": "Research.html#work-in-progress",
-    "href": "Research.html#work-in-progress",
+    "objectID": "Research.html#works-in-progress",
+    "href": "Research.html#works-in-progress",
     "title": "Research",
-    "section": "Work in progress",
-    "text": "Work in progress\n\nUsing County-Level STI Surveillance to Characterize HIV Burden: A Regional Index for California and Florida\nI build a regional index from county chlamydia, gonorrhea, and primary and secondary syphilis rates to test whether bacterial STI surveillance can show where diagnosed HIV burden sits across counties in California and Florida (2008–2024). Using a county-year panel built from CDC AtlasPlus data, I estimate region-by-disease specifications with year fixed effects, CR2 cluster-robust inference, and multiple imputation for suppressed HIV counts. STI indices mark between-county differences in HIV burden but do not improve forecasts.\nThe analysis runs in Shiny AP Econometrics, which extends it to other states and produces matching R and Python replication scripts.\n\n\nFederal HIV Prevention Funding and HIV Outcomes: Evidence from CDC PS21-2102 in Los Angeles County, CA"
+    "section": "Works in progress",
+    "text": "Works in progress\n\nUsing County-Level STI Surveillance to Characterize HIV Burden: A Regional Index for California and Florida\nI build a regional index from county chlamydia, gonorrhea, and primary and secondary syphilis rates to test whether bacterial STI surveillance can show where diagnosed HIV burden sits across counties in California and Florida (2008–2024). Using a county-year panel built from CDC AtlasPlus data, I estimate region-by-disease specifications with year fixed effects, CR2 cluster-robust inference, and multiple imputation for suppressed HIV counts. STI indices mark between-county differences in HIV burden but do not improve forecasts.\nThe analysis runs in Shiny AP Econometrics, which extends it to other states and produces matching R and Python replication scripts.\n\n\nFederal HIV Prevention Funding and HIV Outcomes: Evidence from CDC PS21-2102 in Los Angeles County, CA\nI estimate the effect of the CDC’s PS21-2102 HIV-prevention funding in Los Angeles County. Funding was received separately by five federally qualified health centers and one community-based organization. Using a dose-response design that separates PS21-2102 from Ryan White funding, I examine whether the type of organization delivering testing, PrEP, and viral-suppression services shapes the return on federal HIV-prevention dollars."
   },
   {
     "objectID": "Research.html#research-software",
@@ -88,49 +88,63 @@
     "href": "CV.html",
     "title": "Curriculum Vitae",
     "section": "",
-    "text": "Download PDF   meyer542@uwm.edu · LinkedIn\nEconomics PhD candidate (health, public economics, econometrics) studying county-level HIV surveillance and federal HIV prevention funding. Ten years in bank risk and BSA/AML compliance, including directing programs at two community banks."
+    "text": "Download PDF\nDepartment of Economics, University of Wisconsin–Milwaukee, Milwaukee, Wisconsin meyer542@uwm.edu · LinkedIn"
   },
   {
     "objectID": "CV.html#education",
     "href": "CV.html#education",
     "title": "Curriculum Vitae",
     "section": "Education",
-    "text": "Education\n\nPhD, Economics · University of Wisconsin–Milwaukee · expected 2030\n\nPassed qualifying exams June 2026. Advisor: Scott J. Adams.\n\nMA, Economics · University of Wisconsin–Milwaukee · 2026\n\nCertificate in Applied Econometrics and Data Analysis.\n\n\nBS, Mathematics · Minnesota State University Moorhead · 2015"
+    "text": "Education\n\nPhD, Economics · University of Wisconsin–Milwaukee · expected 2030\n\nQualifying examinations passed June 2026. Advisor: Scott J. Adams.\n\nMA, Economics · University of Wisconsin–Milwaukee · 2026\n\nCertificate in Applied Econometrics and Data Analysis.\n\n\nBS, Mathematics · Minnesota State University Moorhead · 2015"
   },
   {
-    "objectID": "CV.html#research-in-progress",
-    "href": "CV.html#research-in-progress",
+    "objectID": "CV.html#research-fields",
+    "href": "CV.html#research-fields",
     "title": "Curriculum Vitae",
-    "section": "Research in progress",
-    "text": "Research in progress\n\nUsing County-Level STI Surveillance to Characterize HIV Burden: A Regional Index for California and Florida. Details\nFederal HIV Prevention Funding and HIV Outcomes: Evidence from CDC PS21-2102 in Los Angeles County, CA.\n\nResearch software: Shiny AP Econometrics, Shiny TDA."
+    "section": "Research fields",
+    "text": "Research fields\nHealth economics, public economics, econometrics"
   },
   {
-    "objectID": "CV.html#teaching",
-    "href": "CV.html#teaching",
+    "objectID": "CV.html#works-in-progress",
+    "href": "CV.html#works-in-progress",
     "title": "Curriculum Vitae",
-    "section": "Teaching",
-    "text": "Teaching\n\nGraduate Teaching Assistant · Department of Economics, University of Wisconsin–Milwaukee · 2025–present\n\nInstructor, Economics 110 (Economics of Personal Finance): Fall 2026, Spring 2027.\n\n\nTA, Economics 104 (Principles of Macroeconomics): Fall 2025, Spring 2026."
+    "section": "Works in progress",
+    "text": "Works in progress\n\nUsing County-Level STI Surveillance to Characterize HIV Burden: A Regional Index for California and Florida\n\nI build a regional index from county chlamydia, gonorrhea, and primary and secondary syphilis rates to test whether bacterial STI surveillance can show where diagnosed HIV burden sits across counties in California and Florida (2008–2024). Using a county-year panel built from CDC AtlasPlus data, I estimate region-by-disease specifications with year fixed effects, CR2 cluster-robust inference, and multiple imputation for suppressed HIV counts. STI indices mark between-county differences in HIV burden but do not improve forecasts.\n\nFederal HIV Prevention Funding and HIV Outcomes: Evidence from CDC PS21-2102 in Los Angeles County, CA\n\nI estimate the effect of the CDC’s PS21-2102 HIV-prevention funding in Los Angeles County. Funding was received separately by five federally qualified health centers and one community-based organization. Using a dose-response design that separates PS21-2102 from Ryan White funding, I examine whether the type of organization delivering testing, PrEP, and viral-suppression services shapes the return on federal HIV-prevention dollars."
+  },
+  {
+    "objectID": "CV.html#research-software",
+    "href": "CV.html#research-software",
+    "title": "Curriculum Vitae",
+    "section": "Research software",
+    "text": "Research software\n\nShiny TDA: The Shape of HIV Across the United States · 2026\n\nShiny for Python, R · GitHub: TDA-EHE\n\n\nBuilt a tested Python pipeline and Shiny for Python app that applies persistent homology to U.S. county HIV diagnosis rates (2008–2024), mapping hotspot prominence, basins, and merge trees. Found no detectable post-2020 change under the Ending the HIV Epidemic initiative (event study of 453 hotspot pairs, p = 0.59) and traced about two-thirds of the variance to count noise.\n\nShiny AP Econometrics · 2026\n\nShiny for Python, R · GitHub: US-STI-Econometrics-Dashboard\n\n\nGeneralized the dissertation’s California STI index to any U.S. state with CDC AtlasPlus county data: regressions of HIV on STI rates with fixed effects, CR2 and wild cluster bootstrap inference. Added multiple imputation of suppressed counts, Ridge/LASSO/elastic-net county forecasts, and reports that ship standalone R and Python replication scripts, verified by a pytest suite."
+  },
+  {
+    "objectID": "CV.html#teaching-experience",
+    "href": "CV.html#teaching-experience",
+    "title": "Curriculum Vitae",
+    "section": "Teaching experience",
+    "text": "Teaching experience\nUniversity of Wisconsin–Milwaukee, Department of Economics\n\nInstructor: Economics of Personal Finance · Fall 2026, Spring 2027\nTeaching Assistant: Principles of Macroeconomics · Fall 2025, Spring 2026"
   },
   {
     "objectID": "CV.html#professional-experience",
     "href": "CV.html#professional-experience",
     "title": "Curriculum Vitae",
     "section": "Professional experience",
-    "text": "Professional experience\n\nBSA/AML Officer · Community State Bank (Union Grove, WI); State Bank of Lake Park (Lake Park, MN) · 2021–2024\n\nDirected BSA/AML and audit programs across two community banks, reporting to executives, boards, and federal regulators (FDIC). Led responses to state and federal examinations and rebuilt internal-control and audit frameworks.\n\nFraud Prevention Associate · Bank of the West (Fargo, ND) · 2016–2020\n\nBuilt tools that saved the team 70 hours of data entry a month (2017 Banking Service Group Hero Award). Reviewed high-risk alerts across online banking, ACH, Zelle, and mobile channels.\n\nCustomer Service Representative and Team Lead · Bank of the West (Fargo, ND) · 2014–2016\n\nPromoted to team lead, coaching agents and resolving escalated complaints."
+    "text": "Professional experience\nBank Secrecy Act/Anti-Money Laundering (BSA/AML) Officer · 2021–2024 Community State Bank (Union Grove, WI); State Bank of Lake Park (Lake Park, MN)\n\nDirected BSA/AML and audit programs across two community banks — risk assessments, suspicious activity monitoring, regulatory filings, and special investigations — reporting to the C-suite, boards, and federal regulators (FDIC).\nOrganized and conducted responses to state and federal regulatory examinations, including cybersecurity preparedness, deposit and loan compliance, and operations.\nExamined consumer lending bank compliance policy (FCRA, Fair Lending, MLA) and deposit (Reg CC). Built and overhauled internal-control and audit frameworks.\n\nFraud Prevention Associate · 2016–2020 Bank of the West (Fargo, ND)\n\nDeveloped and deployed customized tools designed to increase efficiency and reduce error in data-entry tasks, saving 70 hours of labor monthly across the team; received the 2017 Banking Service Group Hero Award.\nIdentified, escalated, and prevented fraud across online banking, ACH, Zelle, and mobile platforms by reviewing high-risk alerts and transactions.\nCollaborated with fraud-prevention teams to refine monitoring systems and strengthen detection of emerging threats in digital banking channels.\n\nCustomer Service Representative & Team Lead · 2014–2016 Bank of the West (Fargo, ND)\n\nHandled 80+ calls daily on balances, disputes, and fraud escalations; promoted to team lead, coaching agents through difficult calls and resolving escalated complaints."
   },
   {
     "objectID": "CV.html#skills",
     "href": "CV.html#skills",
     "title": "Curriculum Vitae",
     "section": "Skills",
-    "text": "Skills\n\nLanguages and tools\n\nR, Python, Git, LaTeX, JupyterLab\n\nEconometrics and causal inference\n\nPanel data and fixed effects, difference-in-differences, instrumental variables, time series, forecasting\n\nMachine learning\n\nLASSO, ridge, random forests, scikit-learn, NumPy, PyTorch, TensorFlow"
+    "text": "Skills\n\nProgramming and tools\n\nR, Python, Git, LaTeX, JupyterLab\n\nEconometrics and causal inference\n\nPanel data/fixed effects, DiD, IV, time series, forecasting\n\nMachine learning\n\nLASSO, Ridge, random forests, scikit-learn, NumPy, PyTorch, TensorFlow\n\nLanguages\n\nEnglish (native), French (advanced)"
   },
   {
     "objectID": "Projects.html",
     "href": "Projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Shiny AP Econometrics\n\n\n\nHIV\n\nSTIs\n\neconometrics\n\nforecasting\n\nShiny\n\n\n\nA Shiny for Python app for county-level HIV and STI analysis in any U.S. state: regional STI indexes, HIV–STI regressions, forecasts, and population and Ending the HIV…\n\n\n\n\n\n\n\n\n\n\n\n\nShiny TDA: The Shape of HIV Across the United States\n\n\n\nHIV\n\ntopology\n\nEHE\n\nShiny\n\n\n\nAn exploratory Shiny for Python application designed for topological data analysis of CDC AtlasPlus HIV data in the United States (2008–2024), designed to explore the impact…\n\n\n\n\n\nNo matching items"
+    "text": "Shiny AP Econometrics\n\n\n\nHIV\n\nSTIs\n\neconometrics\n\nforecasting\n\nShiny\n\n\n\nA Shiny for Python app for county-level HIV and STI analysis in any U.S. state: regional STI indexes, HIV–STI regressions, forecasts, and population and Ending the HIV…\n\n\n\n\n\n\n\n\n\n\n\n\nShiny TDA: The Shape of HIV Across the United States\n\n\n\nHIV\n\ntopology\n\nEHE\n\nShiny\n\n\n\nAn exploratory Shiny for Python application for topological data analysis of CDC AtlasPlus HIV data in the United States (2008–2024), built to explore the impact of the…\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "Teaching.html",
