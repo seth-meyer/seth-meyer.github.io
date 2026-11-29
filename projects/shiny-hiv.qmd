@@ -2,10 +2,13 @@
 title: "Shiny HIV Econometrics"
 description: "A Shiny for Python app that tests, state by state, whether county STI rates show where diagnosed HIV burden is concentrated."
 categories: [HIV, STIs, econometrics, forecasting, Shiny]
-image: images/sti-forecasting.svg
+image: images/shiny-hiv.svg
+date-modified: last-modified
 ---
 
-[View the code on GitHub](https://github.com/seth-meyer/US-STI-Econometrics-Dashboard){.btn .btn-primary}
+<!-- After the Posit Connect Cloud deploy, replace APP_URL and uncomment the first button (and the embed below).
+[Open the app](APP_URL){.btn .btn-primary} -->
+[View the code on GitHub](https://github.com/seth-meyer/Shiny-HIV-Econometrics){.btn .btn-primary}
 
 ## What it is
 
@@ -50,3 +53,22 @@ Small counties often have their HIV counts suppressed, while their STI surveilla
 ::: {.callout-note title="Scope"}
 The app describes associations, not causes. It does not estimate the effect of any program, and HIV diagnoses reflect testing as well as transmission.
 :::
+
+## Data, versions and citation
+
+| | |
+|---|---|
+| App version | Shiny-HIV 1.6.0 |
+| Data release | `shiny-hiv` v1.0.0 (11 files; checksums, schemas and row counts in its manifest) |
+| Hosting | Posit Connect Cloud (app) · Cloudflare R2 (data, read-only) |
+| Source code | [github.com/seth-meyer/Shiny-HIV-Econometrics](https://github.com/seth-meyer/Shiny-HIV-Econometrics) (MIT) |
+
+Every PDF the app produces records the app version, the data release and a SHA-256 fingerprint of each data file, so a result can be traced to the exact data behind it.
+
+**Data sources.** CDC NCHHSTP [AtlasPlus](https://www.cdc.gov/nchhstp/atlas/) county data (HIV diagnoses and prevalence 2008–2024; chlamydia, gonorrhea, and primary and secondary syphilis 2000–2023); U.S. Census Bureau cartographic boundary files, the 2025 county adjacency file, the 2020 Census and the American Community Survey 5-year estimates (table B01003); the CDC PS21-2102 EHE county typology and CBO directory; and the Paper STI Index v2 regions for California.
+
+**Cite as:** Meyer, S. (2026). *Shiny HIV Econometrics* (Shiny-HIV 1.6.0, data release shiny-hiv v1.0.0) [Software]. https://github.com/seth-meyer/Shiny-HIV-Econometrics
+
+<!-- Embedding (once Connect Cloud allows framing; keep the full-screen link above either way):
+<iframe src="APP_URL" title="Shiny HIV Econometrics" style="width:100%; height:85vh; border:0;" loading="lazy"></iframe>
+-->
