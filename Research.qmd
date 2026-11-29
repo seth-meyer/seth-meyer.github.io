@@ -11,7 +11,7 @@ I study county-level HIV surveillance and federal HIV prevention funding in the 
 
 I build a regional index from county chlamydia, gonorrhea, and primary and secondary syphilis rates to test whether bacterial STI surveillance can show where diagnosed HIV burden sits across counties in California and Florida (2008–2024). Using a county-year panel built from CDC AtlasPlus data, I estimate region-by-disease specifications with year fixed effects, CR2 cluster-robust inference, and multiple imputation for suppressed HIV counts. STI indices mark between-county differences in HIV burden but do not improve forecasts.
 
-The analysis runs in the [US HIV/STI Econometrics Dashboard](projects/sti-forecasting.qmd), which extends it to other states and produces matching R and Python replication scripts.
+The analysis runs in [Shiny AP Econometrics](projects/sti-forecasting.qmd), which extends it to other states and produces matching R and Python replication scripts.
 :::
 
 ::: {.area .rust}
@@ -20,10 +20,10 @@ The analysis runs in the [US HIV/STI Econometrics Dashboard](projects/sti-foreca
 
 ## Research software
 
-[US HIV/STI Econometrics Dashboard](projects/sti-forecasting.qmd)
+[Shiny AP Econometrics](projects/sti-forecasting.qmd)
 : A Shiny for Python app that tests, state by state, whether county STI rates show where diagnosed HIV burden is concentrated.
 
-[TDA-EHE](projects/tda-ehe.qmd)
+[Shiny TDA](projects/tda-ehe.qmd)
 : Topological data analysis of county HIV hotspots from 2008 to 2024, and a test of whether the [Ending the HIV Epidemic](https://www.hiv.gov/federal-response/ending-the-hiv-epidemic/overview) initiative changed their structure. Working results, not peer reviewed.
 
 ## Data

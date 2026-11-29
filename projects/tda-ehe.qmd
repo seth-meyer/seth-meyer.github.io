@@ -1,6 +1,6 @@
 ---
-title: "TDA-EHE: The Shape of HIV Across U.S. Counties"
-description: "Topological data analysis of county HIV hotspots, 2008–2024, and a test of whether the Ending the HIV Epidemic initiative changed them."
+title: "Shiny TDA: The Shape of HIV Across the United States"
+description: "An exploratory Shiny for Python application designed for topological data analysis of CDC AtlasPlus HIV data in the United States (2008–2024), designed to explore the impact of the Ending the HIV Epidemic visually and interactively."
 categories: [HIV, topology, EHE, Shiny]
 image: images/tda-ehe.svg
 ---
@@ -15,7 +15,7 @@ An interactive tool that uses topological data analysis to map HIV hotspots acro
 
 ## What it is
 
-TDA-EHE is a research pipeline and interactive app built for my dissertation on the EHE initiative. It treats the county HIV diagnosis rate as terrain over the map. Peaks are hotspots. A peak's **prominence** is how far it rises above the lowest point you have to cross to reach higher ground.
+Shiny TDA is a research pipeline and interactive app built for my dissertation on the EHE initiative. It treats the county HIV diagnosis rate as terrain over the map. Peaks are hotspots. A peak's **prominence** is how far it rises above the lowest point you have to cross to reach higher ground.
 
 ## How it is built
 

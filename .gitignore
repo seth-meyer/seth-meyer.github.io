@@ -2,3 +2,5 @@
 **/*.quarto_ipynb
 README.md
 /_site/
+/files/raw_cv/
+.DS_Store

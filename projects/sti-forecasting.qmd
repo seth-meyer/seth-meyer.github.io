@@ -1,6 +1,6 @@
 ---
-title: "US HIV/STI Econometrics Dashboard"
-description: "A Shiny for Python app for county-level HIV and STI analysis in any U.S. state: regional STI indexes, HIV–STI regressions, forecasts, and population and EHE dashboards, with every report reproducible in R or Python."
+title: "Shiny AP Econometrics"
+description: "A Shiny for Python app for county-level HIV and STI analysis in any U.S. state: regional STI indexes, HIV–STI regressions, forecasts, and population and Ending the HIV Epidemic dashboards, with every report reproducible in R or Python."
 categories: [HIV, STIs, econometrics, forecasting, Shiny]
 image: images/sti-forecasting.svg
 ---
@@ -9,7 +9,7 @@ image: images/sti-forecasting.svg
 
 ## What it is
 
-The US HIV/STI Econometrics Dashboard is a [Shiny for Python](https://shiny.posit.co/py/) application for analyzing sexually transmitted infections (STIs) and HIV at the county level across the United States. It runs the analysis behind the first paper of my dissertation. That paper asks whether county STI rates, which are reported far more completely than HIV counts, can show where diagnosed HIV burden is concentrated. The app takes that analysis beyond California to other states.
+Shiny AP Econometrics is a [Shiny for Python](https://shiny.posit.co/py/) application for analyzing sexually transmitted infections (STIs) and HIV at the county level across the United States. It runs the analysis behind the first paper of my dissertation. That paper asks whether county STI rates, which are reported far more completely than HIV counts, can show where diagnosed HIV burden is concentrated. The app takes that analysis beyond California to other states.
 
 ## How it is built
 
@@ -45,8 +45,8 @@ Report everything
 
 ## Why it matters
 
-Small counties often have their HIV counts suppressed, while their STI surveillance is much more complete. If STI rates track where HIV burden sits, health departments have a fuller map to work from. The dashboard makes that question testable state by state. It also makes every answer checkable: each result carries its configuration, and anyone can rerun it in R or Python.
+Small counties often have their HIV counts suppressed, while their STI surveillance is much more complete. If STI rates track where HIV burden sits, health departments have a fuller map to work from. The app makes that question testable state by state. It also makes every answer checkable: each result carries its configuration, and anyone can rerun it in R or Python.
 
 ::: {.callout-note title="Scope"}
-The dashboard describes associations, not causes. It does not estimate the effect of any program, and HIV diagnoses reflect testing as well as transmission.
+The app describes associations, not causes. It does not estimate the effect of any program, and HIV diagnoses reflect testing as well as transmission.
 :::

@@ -22,7 +22,7 @@ Economics PhD candidate (health, public economics, econometrics) studying county
 - *Using County-Level STI Surveillance to Characterize HIV Burden: A Regional Index for California and Florida.* [Details](Research.qmd)
 - *Federal HIV Prevention Funding and HIV Outcomes: Evidence from CDC PS21-2102 in Los Angeles County, CA.*
 
-Research software: [US HIV/STI Econometrics Dashboard](projects/sti-forecasting.qmd), [TDA-EHE](projects/tda-ehe.qmd).
+Research software: [Shiny AP Econometrics](projects/sti-forecasting.qmd), [Shiny TDA](projects/tda-ehe.qmd).
 
 ## Teaching
 
