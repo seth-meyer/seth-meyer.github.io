@@ -1,6 +1,6 @@
 ---
-title: "Shiny AP Econometrics"
-description: "A Shiny for Python app for county-level HIV and STI analysis in any U.S. state: regional STI indexes, HIV–STI regressions, forecasts, and population and Ending the HIV Epidemic dashboards, with every report reproducible in R or Python."
+title: "Shiny HIV Econometrics"
+description: "A Shiny for Python app that tests, state by state, whether county STI rates show where diagnosed HIV burden is concentrated."
 categories: [HIV, STIs, econometrics, forecasting, Shiny]
 image: images/sti-forecasting.svg
 ---
@@ -9,7 +9,7 @@ image: images/sti-forecasting.svg
 
 ## What it is
 
-Shiny AP Econometrics is a [Shiny for Python](https://shiny.posit.co/py/) application for analyzing sexually transmitted infections (STIs) and HIV at the county level across the United States. It runs the analysis behind the first paper of my dissertation. That paper asks whether county STI rates, which are reported far more completely than HIV counts, can show where diagnosed HIV burden is concentrated. The app takes that analysis beyond California to other states.
+Shiny HIV Econometrics is a [Shiny for Python](https://shiny.posit.co/py/) application for analyzing sexually transmitted infections (STIs) and HIV at the county level across the United States. It runs the analysis behind the first paper of my dissertation. That paper asks whether county STI rates, which are reported far more completely than HIV counts, can show where diagnosed HIV burden is concentrated. The app takes that analysis beyond California to other states.
 
 ## How it is built
 

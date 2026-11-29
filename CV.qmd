@@ -33,11 +33,11 @@ Health economics, public economics, econometrics
 
 ## Research software
 
-**[Shiny TDA: The Shape of HIV Across the United States](projects/tda-ehe.qmd)** · 2026
+**[Shiny TDA: The Shape of HIV Across the United States](projects/shiny-tda.qmd)** · 2026
 : *Shiny for Python, R* · GitHub: [TDA-EHE](https://github.com/seth-meyer/TDA-EHE)
 : Built a tested Python pipeline and Shiny for Python app that applies persistent homology to U.S. county HIV diagnosis rates (2008–2024), mapping hotspot prominence, basins, and merge trees. Found no detectable post-2020 change under the Ending the HIV Epidemic initiative (event study of 453 hotspot pairs, p = 0.59) and traced about two-thirds of the variance to count noise.
 
-**[Shiny AP Econometrics](projects/sti-forecasting.qmd)** · 2026
+**[Shiny HIV Econometrics](projects/shiny-hiv.qmd)** · 2026
 : *Shiny for Python, R* · GitHub: [US-STI-Econometrics-Dashboard](https://github.com/seth-meyer/US-STI-Econometrics-Dashboard)
 : Generalized the dissertation's California STI index to any U.S. state with CDC AtlasPlus county data: regressions of HIV on STI rates with fixed effects, CR2 and wild cluster bootstrap inference. Added multiple imputation of suppressed counts, Ridge/LASSO/elastic-net county forecasts, and reports that ship standalone R and Python replication scripts, verified by a pytest suite.
 

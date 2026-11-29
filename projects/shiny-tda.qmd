@@ -1,6 +1,6 @@
 ---
 title: "Shiny TDA: The Shape of HIV Across the United States"
-description: "An exploratory Shiny for Python application for topological data analysis of CDC AtlasPlus HIV data in the United States (2008–2024), built to explore the impact of the Ending the HIV Epidemic initiative visually and interactively."
+description: "A Shiny for Python app that maps county HIV hotspots from 2008 to 2024 and tests whether the Ending the HIV Epidemic initiative changed them."
 categories: [HIV, topology, EHE, Shiny]
 image: images/tda-ehe.svg
 ---
