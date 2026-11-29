@@ -28,7 +28,7 @@ website:
         href: https://github.com/seth-meyer
         aria-label: GitHub
   page-footer:
-    left: "© 2026 Seth Meyer · ORCID [0009-0005-7062-1114](https://orcid.org/0009-0005-7062-1114)"
+    left: "© 2026 Seth Meyer · [GitHub](https://github.com/seth-meyer) · [LinkedIn](https://www.linkedin.com/in/sethjcmeyer/)"
     right: "Built with [Quarto](https://quarto.org)"
 
 format:
