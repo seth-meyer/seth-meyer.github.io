@@ -2,42 +2,42 @@
   {
     "objectID": "projects/tda-ehe.html",
     "href": "projects/tda-ehe.html",
-    "title": "TDA-EHE: The Shape of HIV Across U.S. Counties",
+    "title": "Shiny TDA: The Shape of HIV Across the United States",
     "section": "",
     "text": "View the code on GitHub\nAn interactive tool that uses topological data analysis to map HIV hotspots across U.S. counties from 2008 to 2024. It shows how they are arranged, how they connect, and how they change over time, and it tests whether the federal Ending the HIV Epidemic (EHE) initiative changed that structure."
   },
   {
     "objectID": "projects/tda-ehe.html#what-it-is",
     "href": "projects/tda-ehe.html#what-it-is",
-    "title": "TDA-EHE: The Shape of HIV Across U.S. Counties",
+    "title": "Shiny TDA: The Shape of HIV Across the United States",
     "section": "What it is",
-    "text": "What it is\nTDA-EHE is a research pipeline and interactive app built for my dissertation on the EHE initiative. It treats the county HIV diagnosis rate as terrain over the map. Peaks are hotspots. A peak’s prominence is how far it rises above the lowest point you have to cross to reach higher ground."
+    "text": "What it is\nShiny TDA is a research pipeline and interactive app built for my dissertation on the EHE initiative. It treats the county HIV diagnosis rate as terrain over the map. Peaks are hotspots. A peak’s prominence is how far it rises above the lowest point you have to cross to reach higher ground."
   },
   {
     "objectID": "projects/tda-ehe.html#how-it-is-built",
     "href": "projects/tda-ehe.html#how-it-is-built",
-    "title": "TDA-EHE: The Shape of HIV Across U.S. Counties",
+    "title": "Shiny TDA: The Shape of HIV Across the United States",
     "section": "How it is built",
     "text": "How it is built\n\nData\n\nPublic CDC AtlasPlus county counts of HIV diagnoses and prevalence (ages 13+), plus Census county boundaries. Diagnoses are not new infections: they move with testing as well as with transmission.\n\nSmoothing\n\nEmpirical-Bayes rates. Counts the CDC suppresses (1–4 cases) are treated as a range, not as zero.\n\nTopology\n\nPersistent homology on the network of neighboring counties, plus merge trees, watershed basins, and hotspot tracking from year to year.\n\nInference\n\nAn event study in R, wild cluster bootstrap p-values, and a second bootstrap that measures how much of the structure is just count noise.\n\nApp\n\nShiny for Python, backed by a tested Python pipeline. Every design decision is logged with its reason."
   },
   {
     "objectID": "projects/tda-ehe.html#what-it-can-do",
     "href": "projects/tda-ehe.html#what-it-can-do",
-    "title": "TDA-EHE: The Shape of HIV Across U.S. Counties",
+    "title": "Shiny TDA: The Shape of HIV Across the United States",
     "section": "What it can do",
     "text": "What it can do\nChoose the nation or any contiguous state, then a year and a smoothing method. Each state includes a ring of neighboring counties so its borders aren’t treated as the edge of the map. From there you can:\n\nclick a hotspot to see its peak and the low point that separates it from higher ground;\nsee which hotspot each county belongs to, including across state lines;\nfollow hotspots as they appear, merge, and disappear over time;\noverlay the counties EHE designated;\ncheck, year by year, how much of the data is published, zero, or suppressed."
   },
   {
     "objectID": "projects/tda-ehe.html#why-it-matters",
     "href": "projects/tda-ehe.html#why-it-matters",
-    "title": "TDA-EHE: The Shape of HIV Across U.S. Counties",
+    "title": "Shiny TDA: The Shape of HIV Across the United States",
     "section": "Why it matters",
     "text": "Why it matters\nA standard map ranks counties by how high their rates are. Prominence ranks them by how much they stand out from their surroundings, which is a different question. The results show which EHE counties are hotspots in their own right and which sit on the slopes of a neighbor’s hotspot."
   },
   {
     "objectID": "projects/tda-ehe.html#what-it-finds-and-its-limits",
     "href": "projects/tda-ehe.html#what-it-finds-and-its-limits",
-    "title": "TDA-EHE: The Shape of HIV Across U.S. Counties",
+    "title": "Shiny TDA: The Shape of HIV Across the United States",
     "section": "What it finds, and its limits",
     "text": "What it finds, and its limits\nAn event study of prominence finds no detectable change after 2020 (453 hotspot pairs, 29 treated, in 18 states; p = 0.59). The reason can be measured. The low point between hotspots is usually a small county with suppressed or zero counts, and about two-thirds of the estimate’s uncertainty is count noise there. Redrawing the counts at random moves the national picture by more than a typical hotspot stands out.\nFor anyone using topological methods on small-area health data, that noise floor is a result in its own right: it shows how much signal is there before the analysis starts."
   },
@@ -46,7 +46,7 @@
     "href": "index.html",
     "title": "Seth Meyer",
     "section": "",
-    "text": "I’m a PhD candidate in economics at the University of Wisconsin–Milwaukee, working in health economics, public economics, and econometrics.\n\nMy dissertation studies county-level HIV surveillance and federal HIV prevention funding in the United States. Alongside the papers I build open, reproducible research software. The US HIV/STI Econometrics Dashboard tests whether county STI rates show where diagnosed HIV burden is concentrated. TDA-EHE uses topological data analysis to map HIV hotspots across U.S. counties and to test whether the federal Ending the HIV Epidemic initiative changed them.\nBefore graduate school I spent ten years in bank risk and BSA/AML compliance, including directing programs at two community banks.\n\n\nInterests\n\nHealth economics\nPublic economics\nEconometrics and forecasting\nHIV and STI surveillance\n\n\n\nEducation\nPhD, Economics · expected 2030 University of Wisconsin–Milwaukee\nMA, Economics · 2026 University of Wisconsin–Milwaukee\nBS, Mathematics · 2015 Minnesota State University Moorhead"
+    "text": "I’m a PhD candidate in economics at the University of Wisconsin–Milwaukee, working in health economics, public economics, and econometrics.\n\nMy dissertation studies county-level HIV surveillance and federal HIV prevention funding in the United States. Alongside the papers I build open, reproducible research software. Shiny AP Econometrics tests whether county STI rates show where diagnosed HIV burden is concentrated. Shiny TDA uses topological data analysis to map HIV hotspots across U.S. counties and to test whether the federal Ending the HIV Epidemic initiative changed them.\nBefore graduate school I spent ten years in bank risk and BSA/AML compliance, including directing programs at two community banks.\n\n\nInterests\n\nHealth economics\nPublic economics\nEconometrics and forecasting\nHIV and STI surveillance\n\n\n\nEducation\nPhD, Economics · expected 2030 University of Wisconsin–Milwaukee\nMA, Economics · 2026 University of Wisconsin–Milwaukee\nBS, Mathematics · 2015 Minnesota State University Moorhead"
   },
   {
     "objectID": "Research.html",
@@ -60,14 +60,14 @@
     "href": "Research.html#work-in-progress",
     "title": "Research",
     "section": "Work in progress",
-    "text": "Work in progress\n\nUsing County-Level STI Surveillance to Characterize HIV Burden: A Regional Index for California and Florida\nI build a regional index from county chlamydia, gonorrhea, and primary and secondary syphilis rates to test whether bacterial STI surveillance can show where diagnosed HIV burden sits across counties in California and Florida (2008–2024). Using a county-year panel built from CDC AtlasPlus data, I estimate region-by-disease specifications with year fixed effects, CR2 cluster-robust inference, and multiple imputation for suppressed HIV counts. STI indices mark between-county differences in HIV burden but do not improve forecasts.\nThe analysis runs in the US HIV/STI Econometrics Dashboard, which extends it to other states and produces matching R and Python replication scripts.\n\n\nFederal HIV Prevention Funding and HIV Outcomes: Evidence from CDC PS21-2102 in Los Angeles County, CA"
+    "text": "Work in progress\n\nUsing County-Level STI Surveillance to Characterize HIV Burden: A Regional Index for California and Florida\nI build a regional index from county chlamydia, gonorrhea, and primary and secondary syphilis rates to test whether bacterial STI surveillance can show where diagnosed HIV burden sits across counties in California and Florida (2008–2024). Using a county-year panel built from CDC AtlasPlus data, I estimate region-by-disease specifications with year fixed effects, CR2 cluster-robust inference, and multiple imputation for suppressed HIV counts. STI indices mark between-county differences in HIV burden but do not improve forecasts.\nThe analysis runs in Shiny AP Econometrics, which extends it to other states and produces matching R and Python replication scripts.\n\n\nFederal HIV Prevention Funding and HIV Outcomes: Evidence from CDC PS21-2102 in Los Angeles County, CA"
   },
   {
     "objectID": "Research.html#research-software",
     "href": "Research.html#research-software",
     "title": "Research",
     "section": "Research software",
-    "text": "Research software\n\nUS HIV/STI Econometrics Dashboard\n\nA Shiny for Python app that tests, state by state, whether county STI rates show where diagnosed HIV burden is concentrated.\n\nTDA-EHE\n\nTopological data analysis of county HIV hotspots from 2008 to 2024, and a test of whether the Ending the HIV Epidemic initiative changed their structure. Working results, not peer reviewed."
+    "text": "Research software\n\nShiny AP Econometrics\n\nA Shiny for Python app that tests, state by state, whether county STI rates show where diagnosed HIV burden is concentrated.\n\nShiny TDA\n\nTopological data analysis of county HIV hotspots from 2008 to 2024, and a test of whether the Ending the HIV Epidemic initiative changed their structure. Working results, not peer reviewed."
   },
   {
     "objectID": "Research.html#data",
@@ -102,7 +102,7 @@
     "href": "CV.html#research-in-progress",
     "title": "Curriculum Vitae",
     "section": "Research in progress",
-    "text": "Research in progress\n\nUsing County-Level STI Surveillance to Characterize HIV Burden: A Regional Index for California and Florida. Details\nFederal HIV Prevention Funding and HIV Outcomes: Evidence from CDC PS21-2102 in Los Angeles County, CA.\n\nResearch software: US HIV/STI Econometrics Dashboard, TDA-EHE."
+    "text": "Research in progress\n\nUsing County-Level STI Surveillance to Characterize HIV Burden: A Regional Index for California and Florida. Details\nFederal HIV Prevention Funding and HIV Outcomes: Evidence from CDC PS21-2102 in Los Angeles County, CA.\n\nResearch software: Shiny AP Econometrics, Shiny TDA."
   },
   {
     "objectID": "CV.html#teaching",
@@ -130,7 +130,7 @@
     "href": "Projects.html",
     "title": "Projects",
     "section": "",
-    "text": "TDA-EHE: The Shape of HIV Across U.S. Counties\n\n\n\nHIV\n\ntopology\n\nEHE\n\nShiny\n\n\n\nTopological data analysis of county HIV hotspots, 2008–2024, and a test of whether the Ending the HIV Epidemic initiative changed them.\n\n\n\n\n\n\n\n\n\n\n\n\nUS HIV/STI Econometrics Dashboard\n\n\n\nHIV\n\nSTIs\n\neconometrics\n\nforecasting\n\nShiny\n\n\n\nA Shiny for Python app for county-level HIV and STI analysis in any U.S. state: regional STI indexes, HIV–STI regressions, forecasts, and population and EHE dashboards, with…\n\n\n\n\n\nNo matching items"
+    "text": "Shiny AP Econometrics\n\n\n\nHIV\n\nSTIs\n\neconometrics\n\nforecasting\n\nShiny\n\n\n\nA Shiny for Python app for county-level HIV and STI analysis in any U.S. state: regional STI indexes, HIV–STI regressions, forecasts, and population and Ending the HIV…\n\n\n\n\n\n\n\n\n\n\n\n\nShiny TDA: The Shape of HIV Across the United States\n\n\n\nHIV\n\ntopology\n\nEHE\n\nShiny\n\n\n\nAn exploratory Shiny for Python application designed for topological data analysis of CDC AtlasPlus HIV data in the United States (2008–2024), designed to explore the impact…\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "Teaching.html",
@@ -156,36 +156,36 @@
   {
     "objectID": "projects/sti-forecasting.html",
     "href": "projects/sti-forecasting.html",
-    "title": "US HIV/STI Econometrics Dashboard",
+    "title": "Shiny AP Econometrics",
     "section": "",
     "text": "View the code on GitHub"
   },
   {
     "objectID": "projects/sti-forecasting.html#what-it-is",
     "href": "projects/sti-forecasting.html#what-it-is",
-    "title": "US HIV/STI Econometrics Dashboard",
+    "title": "Shiny AP Econometrics",
     "section": "What it is",
-    "text": "What it is\nThe US HIV/STI Econometrics Dashboard is a Shiny for Python application for analyzing sexually transmitted infections (STIs) and HIV at the county level across the United States. It runs the analysis behind the first paper of my dissertation. That paper asks whether county STI rates, which are reported far more completely than HIV counts, can show where diagnosed HIV burden is concentrated. The app takes that analysis beyond California to other states."
+    "text": "What it is\nShiny AP Econometrics is a Shiny for Python application for analyzing sexually transmitted infections (STIs) and HIV at the county level across the United States. It runs the analysis behind the first paper of my dissertation. That paper asks whether county STI rates, which are reported far more completely than HIV counts, can show where diagnosed HIV burden is concentrated. The app takes that analysis beyond California to other states."
   },
   {
     "objectID": "projects/sti-forecasting.html#how-it-is-built",
     "href": "projects/sti-forecasting.html#how-it-is-built",
-    "title": "US HIV/STI Econometrics Dashboard",
+    "title": "Shiny AP Econometrics",
     "section": "How it is built",
     "text": "How it is built\nThe app combines three earlier projects:\n\nthe original STI Index analysis for California, written in R;\na county-level forecaster from a graduate machine-learning course;\na population and Ending the HIV Epidemic dashboard.\n\nIt uses CDC AtlasPlus county data for all 50 states and DC: HIV diagnoses and prevalence for 2008–2024, and chlamydia, gonorrhea, and primary and secondary syphilis for 2000–2023. Population figures come from AtlasPlus, the 2020 Census, and the American Community Survey.\nA test suite checks the statistics against independent implementations. The app reproduces the original California results to about eight decimal places."
   },
   {
     "objectID": "projects/sti-forecasting.html#what-it-can-do",
     "href": "projects/sti-forecasting.html#what-it-can-do",
-    "title": "US HIV/STI Econometrics Dashboard",
+    "title": "Shiny AP Econometrics",
     "section": "What it can do",
     "text": "What it can do\n\nBuild a regional STI index\n\nEach county’s rate is measured against its region’s mean in a base year. Users draw the regions themselves and can turn on population weighting.\n\nEstimate the HIV–STI relationship\n\nFor each state it runs 24 regressions (4 regions × 2 HIV measures × 3 STIs) with year fixed effects and county-clustered inference, using either a wild cluster bootstrap or CR2 standard errors. Placebo tests and robustness checks are included.\n\nTest prediction\n\nIt checks whether last year’s STI index predicts a county’s HIV rate better than simply carrying last year’s rate forward.\n\nForecast\n\nIt produces one-year-ahead county forecasts with ridge, LASSO, and elastic net, along with back-tests, prediction intervals, and spatial diagnostics (Moran’s I, LISA).\n\nHandle suppressed data openly\n\nIt records whether each county-year value was reported, zero, suppressed, or unavailable. Suppressed HIV counts can be excluded, or filled in within their known range of 1 to 4 cases.\n\nReport everything\n\nEach run produces a PDF that records its full configuration, the figures and tables as files, and standalone R and Python scripts that reproduce the results without the app."
   },
   {
     "objectID": "projects/sti-forecasting.html#why-it-matters",
     "href": "projects/sti-forecasting.html#why-it-matters",
-    "title": "US HIV/STI Econometrics Dashboard",
+    "title": "Shiny AP Econometrics",
     "section": "Why it matters",
-    "text": "Why it matters\nSmall counties often have their HIV counts suppressed, while their STI surveillance is much more complete. If STI rates track where HIV burden sits, health departments have a fuller map to work from. The dashboard makes that question testable state by state. It also makes every answer checkable: each result carries its configuration, and anyone can rerun it in R or Python.\n\n\n\n\n\n\nNoteScope\n\n\n\nThe dashboard describes associations, not causes. It does not estimate the effect of any program, and HIV diagnoses reflect testing as well as transmission."
+    "text": "Why it matters\nSmall counties often have their HIV counts suppressed, while their STI surveillance is much more complete. If STI rates track where HIV burden sits, health departments have a fuller map to work from. The app makes that question testable state by state. It also makes every answer checkable: each result carries its configuration, and anyone can rerun it in R or Python.\n\n\n\n\n\n\nNoteScope\n\n\n\nThe app describes associations, not causes. It does not estimate the effect of any program, and HIV diagnoses reflect testing as well as transmission."
   }
 ]
