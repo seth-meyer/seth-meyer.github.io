@@ -80,7 +80,7 @@ ul.task-list li input[type="checkbox"] {
 
 <meta property="og:title" content="Shiny TDA: The Shape of HIV Across the United States – Seth Meyer">
 <meta property="og:description" content="A Shiny for Python app that maps county HIV hotspots from 2008 to 2024 and tests whether the Ending the HIV Epidemic initiative changed them.">
-<meta property="og:image" content="https://seth-meyer.github.io/projects/images/tda-ehe.svg">
+<meta property="og:image" content="https://seth-meyer.github.io/projects/images/shiny-tda.svg">
 <meta property="og:site_name" content="Seth Meyer">
 </head>
 
@@ -150,6 +150,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#what-it-can-do" id="toc-what-it-can-do" class="nav-link" data-scroll-target="#what-it-can-do">What it can do</a></li>
   <li><a href="#why-it-matters" id="toc-why-it-matters" class="nav-link" data-scroll-target="#why-it-matters">Why it matters</a></li>
   <li><a href="#what-it-finds-and-its-limits" id="toc-what-it-finds-and-its-limits" class="nav-link" data-scroll-target="#what-it-finds-and-its-limits">What it finds, and its limits</a></li>
+  <li><a href="#data-versions-and-citation" id="toc-data-versions-and-citation" class="nav-link" data-scroll-target="#data-versions-and-citation">Data, versions and citation</a></li>
   </ul>
 </nav>
     </div>
@@ -178,6 +179,12 @@ ul.task-list li input[type="checkbox"] {
 
     
   
+    <div>
+    <div class="quarto-title-meta-heading">Modified</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date-modified">November 29, 2026</p>
+    </div>
+  </div>
     
   </div>
   
@@ -186,7 +193,9 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><a href="https://github.com/seth-meyer/TDA-EHE" class="btn btn-primary">View the code on GitHub</a></p>
+<!-- After the Posit Connect Cloud deploy, replace APP_URL and uncomment the first button (and the embed below).
+[Open the app](APP_URL){.btn .btn-primary} -->
+<p><a href="https://github.com/seth-meyer/Shiny-TDA" class="btn btn-primary">View the code on GitHub</a></p>
 <div class="callout callout-style-default callout-warning callout-titled" title="Working results">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -249,6 +258,35 @@ Shiny for Python, backed by a tested Python pipeline. Every design decision is l
 <h2 class="anchored" data-anchor-id="what-it-finds-and-its-limits">What it finds, and its limits</h2>
 <p>An event study of prominence finds no detectable change after 2020 (453 hotspot pairs, 29 treated, in 18 states; p = 0.59). The reason can be measured. The low point between hotspots is usually a small county with suppressed or zero counts, and about two-thirds of the estimate’s uncertainty is count noise there. Redrawing the counts at random moves the national picture by more than a typical hotspot stands out.</p>
 <p>For anyone using topological methods on small-area health data, that noise floor is a result in its own right: it shows how much signal is there before the analysis starts.</p>
+</section>
+<section id="data-versions-and-citation" class="level2">
+<h2 class="anchored" data-anchor-id="data-versions-and-citation">Data, versions and citation</h2>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td>App version</td>
+<td>Shiny-TDA 0.0.1 (research software v1)</td>
+</tr>
+<tr class="even">
+<td>Data release</td>
+<td><code>shiny-tda</code> v1.0.0 (2,115 files, 209 MB; checksums, schemas and row counts in its manifest)</td>
+</tr>
+<tr class="odd">
+<td>Hosting</td>
+<td>Posit Connect Cloud (app) · Cloudflare R2 (data, read-only)</td>
+</tr>
+<tr class="even">
+<td>Source code</td>
+<td><a href="https://github.com/seth-meyer/Shiny-TDA">github.com/seth-meyer/Shiny-TDA</a> (code MIT; derived data CC BY 4.0)</td>
+</tr>
+</tbody>
+</table>
+<p>The app shows the data release it is reading in its sidebar.</p>
+<p><strong>Data sources.</strong> CDC NCHHSTP <a href="https://www.cdc.gov/nchhstp/atlas/">AtlasPlus</a> county HIV diagnoses and prevalence (ages 13+), 2008–2024; U.S. Census Bureau TIGER/Line and cartographic boundary files (2020; 2024 for Connecticut’s planning regions), the 2025 county adjacency file and the Vintage 2020 population estimates; the HHS/HIV.gov list of Ending the HIV Epidemic Phase 1 jurisdictions (2019).</p>
+<p><strong>Cite as:</strong> Meyer, S. (2026). <em>Shiny TDA: The Shape of HIV Across the United States</em> (v1, data release shiny-tda v1.0.0) [Software and data]. https://github.com/seth-meyer/Shiny-TDA</p>
+<!-- Embedding (once Connect Cloud allows framing; keep the full-screen link above either way):
+<iframe src="APP_URL" title="Shiny TDA" style="width:100%; height:85vh; border:0;" loading="lazy"></iframe>
+-->
 
 
 </section>

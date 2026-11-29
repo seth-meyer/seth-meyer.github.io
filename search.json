@@ -42,6 +42,13 @@
     "text": "What it finds, and its limits\nAn event study of prominence finds no detectable change after 2020 (453 hotspot pairs, 29 treated, in 18 states; p = 0.59). The reason can be measured. The low point between hotspots is usually a small county with suppressed or zero counts, and about two-thirds of the estimate’s uncertainty is count noise there. Redrawing the counts at random moves the national picture by more than a typical hotspot stands out.\nFor anyone using topological methods on small-area health data, that noise floor is a result in its own right: it shows how much signal is there before the analysis starts."
   },
   {
+    "objectID": "projects/shiny-tda.html#data-versions-and-citation",
+    "href": "projects/shiny-tda.html#data-versions-and-citation",
+    "title": "Shiny TDA: The Shape of HIV Across the United States",
+    "section": "Data, versions and citation",
+    "text": "Data, versions and citation\n\n\n\nApp version\nShiny-TDA 0.0.1 (research software v1)\n\n\nData release\nshiny-tda v1.0.0 (2,115 files, 209 MB; checksums, schemas and row counts in its manifest)\n\n\nHosting\nPosit Connect Cloud (app) · Cloudflare R2 (data, read-only)\n\n\nSource code\ngithub.com/seth-meyer/Shiny-TDA (code MIT; derived data CC BY 4.0)\n\n\n\nThe app shows the data release it is reading in its sidebar.\nData sources. CDC NCHHSTP AtlasPlus county HIV diagnoses and prevalence (ages 13+), 2008–2024; U.S. Census Bureau TIGER/Line and cartographic boundary files (2020; 2024 for Connecticut’s planning regions), the 2025 county adjacency file and the Vintage 2020 population estimates; the HHS/HIV.gov list of Ending the HIV Epidemic Phase 1 jurisdictions (2019).\nCite as: Meyer, S. (2026). Shiny TDA: The Shape of HIV Across the United States (v1, data release shiny-tda v1.0.0) [Software and data]. https://github.com/seth-meyer/Shiny-TDA"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Seth Meyer",
@@ -201,5 +208,12 @@
     "title": "Shiny HIV Econometrics",
     "section": "Why it matters",
     "text": "Why it matters\nSmall counties often have their HIV counts suppressed, while their STI surveillance is much more complete. If STI rates track where HIV burden sits, health departments have a fuller map to work from. The app makes that question testable state by state. It also makes every answer checkable: each result carries its configuration, and anyone can rerun it in R or Python.\n\n\n\n\n\n\nNoteScope\n\n\n\nThe app describes associations, not causes. It does not estimate the effect of any program, and HIV diagnoses reflect testing as well as transmission."
+  },
+  {
+    "objectID": "projects/shiny-hiv.html#data-versions-and-citation",
+    "href": "projects/shiny-hiv.html#data-versions-and-citation",
+    "title": "Shiny HIV Econometrics",
+    "section": "Data, versions and citation",
+    "text": "Data, versions and citation\n\n\n\nApp version\nShiny-HIV 1.6.0\n\n\nData release\nshiny-hiv v1.0.0 (11 files; checksums, schemas and row counts in its manifest)\n\n\nHosting\nPosit Connect Cloud (app) · Cloudflare R2 (data, read-only)\n\n\nSource code\ngithub.com/seth-meyer/Shiny-HIV-Econometrics (MIT)\n\n\n\nEvery PDF the app produces records the app version, the data release and a SHA-256 fingerprint of each data file, so a result can be traced to the exact data behind it.\nData sources. CDC NCHHSTP AtlasPlus county data (HIV diagnoses and prevalence 2008–2024; chlamydia, gonorrhea, and primary and secondary syphilis 2000–2023); U.S. Census Bureau cartographic boundary files, the 2025 county adjacency file, the 2020 Census and the American Community Survey 5-year estimates (table B01003); the CDC PS21-2102 EHE county typology and CBO directory; and the Paper STI Index v2 regions for California.\nCite as: Meyer, S. (2026). Shiny HIV Econometrics (Shiny-HIV 1.6.0, data release shiny-hiv v1.0.0) [Software]. https://github.com/seth-meyer/Shiny-HIV-Econometrics"
   }
 ]
