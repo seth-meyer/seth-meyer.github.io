@@ -151,7 +151,7 @@
     "href": "Projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Shiny HIV\n\n\n\nHIV\n\nSTIs\n\neconometrics\n\nforecasting\n\nShiny\n\n\n\nA Shiny for Python app that tests, state by state, whether county STI rates show where diagnosed HIV burden is concentrated.\n\n\n\n\n\n\n\n\n\n\n\n\nShiny TDA: The Shape of HIV Across the United States\n\n\n\nHIV\n\ntopology\n\nEHE\n\nShiny\n\n\n\nA Shiny for Python app that maps county HIV hotspots from 2008 to 2024 and tests whether the Ending the HIV Epidemic initiative changed them.\n\n\n\n\n\nNo matching items"
+    "text": "Shiny HIV: Regional Index Estimation for HIV/STIs in the United States\n\n\n\nHIV\n\nSTIs\n\neconometrics\n\nforecasting\n\nShiny\n\n\n\nA Shiny for Python app that tests, state by state, whether county STI rates show where diagnosed HIV burden is concentrated.\n\n\n\n\n\n\n\n\n\n\n\n\nShiny TDA: The Shape of HIV Across the United States\n\n\n\nHIV\n\ntopology\n\nEHE\n\nShiny\n\n\n\nA Shiny for Python app that maps county HIV hotspots from 2008 to 2024 and tests whether the Ending the HIV Epidemic initiative changed them.\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "Teaching.html",
@@ -177,42 +177,42 @@
   {
     "objectID": "projects/shiny-hiv.html",
     "href": "projects/shiny-hiv.html",
-    "title": "Shiny HIV",
+    "title": "Shiny HIV: Regional Index Estimation for HIV/STIs in the United States",
     "section": "",
     "text": "Open the app View the code on GitHub"
   },
   {
     "objectID": "projects/shiny-hiv.html#what-it-is",
     "href": "projects/shiny-hiv.html#what-it-is",
-    "title": "Shiny HIV",
+    "title": "Shiny HIV: Regional Index Estimation for HIV/STIs in the United States",
     "section": "What it is",
     "text": "What it is\nShiny HIV is a Shiny for Python application for analyzing sexually transmitted infections (STIs) and HIV at the county level across the United States. It runs the analysis behind the first paper of my dissertation. That paper asks whether county STI rates, which are reported far more completely than HIV counts, can show where diagnosed HIV burden is concentrated. The app takes that analysis beyond California to other states."
   },
   {
     "objectID": "projects/shiny-hiv.html#how-it-is-built",
     "href": "projects/shiny-hiv.html#how-it-is-built",
-    "title": "Shiny HIV",
+    "title": "Shiny HIV: Regional Index Estimation for HIV/STIs in the United States",
     "section": "How it is built",
     "text": "How it is built\nThe app combines three earlier projects:\n\nthe original STI Index analysis for California, written in R;\na county-level forecaster from a graduate machine-learning course;\na population and Ending the HIV Epidemic dashboard.\n\nIt uses CDC AtlasPlus county data for all 50 states and DC: HIV diagnoses and prevalence for 2008–2024, and chlamydia, gonorrhea, and primary and secondary syphilis for 2000–2023. Population figures come from AtlasPlus, the 2020 Census, and the American Community Survey.\nA test suite checks the statistics against independent implementations. The app reproduces the original California results to about eight decimal places."
   },
   {
     "objectID": "projects/shiny-hiv.html#what-it-can-do",
     "href": "projects/shiny-hiv.html#what-it-can-do",
-    "title": "Shiny HIV",
+    "title": "Shiny HIV: Regional Index Estimation for HIV/STIs in the United States",
     "section": "What it can do",
     "text": "What it can do\n\nBuild a regional STI index\n\nEach county’s rate is measured against its region’s mean in a base year. Users draw the regions themselves and can turn on population weighting.\n\nEstimate the HIV–STI relationship\n\nFor each state it runs 24 regressions (4 regions × 2 HIV measures × 3 STIs) with year fixed effects and county-clustered inference, using either a wild cluster bootstrap or CR2 standard errors. Placebo tests and robustness checks are included.\n\nTest prediction\n\nIt checks whether last year’s STI index predicts a county’s HIV rate better than simply carrying last year’s rate forward.\n\nForecast\n\nIt produces one-year-ahead county forecasts with ridge, LASSO, and elastic net, along with back-tests, prediction intervals, and spatial diagnostics (Moran’s I, LISA).\n\nHandle suppressed data openly\n\nIt records whether each county-year value was reported, zero, suppressed, or unavailable. Suppressed HIV counts can be excluded, or filled in within their known range of 1 to 4 cases.\n\nReport everything\n\nEach run produces a PDF that records its full configuration, the figures and tables as files, and standalone R and Python scripts that reproduce the results without the app."
   },
   {
     "objectID": "projects/shiny-hiv.html#why-it-matters",
     "href": "projects/shiny-hiv.html#why-it-matters",
-    "title": "Shiny HIV",
+    "title": "Shiny HIV: Regional Index Estimation for HIV/STIs in the United States",
     "section": "Why it matters",
     "text": "Why it matters\nSmall counties often have their HIV counts suppressed, while their STI surveillance is much more complete. If STI rates track where HIV burden sits, health departments have a fuller map to work from. The app makes that question testable state by state. It also makes every answer checkable: each result carries its configuration, and anyone can rerun it in R or Python.\n\n\n\n\n\n\nNoteScope\n\n\n\nThe app describes associations, not causes. It does not estimate the effect of any program, and HIV diagnoses reflect testing as well as transmission."
   },
   {
     "objectID": "projects/shiny-hiv.html#data-versions-and-citation",
     "href": "projects/shiny-hiv.html#data-versions-and-citation",
-    "title": "Shiny HIV",
+    "title": "Shiny HIV: Regional Index Estimation for HIV/STIs in the United States",
     "section": "Data, versions and citation",
     "text": "Data, versions and citation\n\n\n\nApp version\nShiny-HIV 1.6.0\n\n\nData release\nshiny-hiv v1.0.0 (11 files; checksums, schemas and row counts in its manifest)\n\n\nHosting\nPosit Connect Cloud (app) · Cloudflare R2 (data, read-only)\n\n\nSource code\ngithub.com/seth-meyer/Shiny-HIV (MIT)\n\n\n\nEvery PDF the app produces records the app version, the data release and a SHA-256 fingerprint of each data file, so a result can be traced to the exact data behind it.\nData sources. CDC NCHHSTP AtlasPlus county data (HIV diagnoses and prevalence 2008–2024; chlamydia, gonorrhea, and primary and secondary syphilis 2000–2023); U.S. Census Bureau cartographic boundary files, the 2025 county adjacency file, the 2020 Census and the American Community Survey 5-year estimates (table B01003); the CDC PS21-2102 EHE county typology and CBO directory; and the Paper STI Index v2 regions for California.\nCite as: Meyer, S. (2026). Shiny HIV (Shiny-HIV 1.6.0, data release shiny-hiv v1.0.0) [Software]. https://github.com/seth-meyer/Shiny-HIV"
   }
