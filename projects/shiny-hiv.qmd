@@ -1,5 +1,5 @@
 ---
-title: "Shiny HIV"
+title: "Shiny HIV: Regional Index Estimation for HIV/STIs in the United States"
 description: "A Shiny for Python app that tests, state by state, whether county STI rates show where diagnosed HIV burden is concentrated."
 categories: [HIV, STIs, econometrics, forecasting, Shiny]
 image: images/shiny-hiv.svg
