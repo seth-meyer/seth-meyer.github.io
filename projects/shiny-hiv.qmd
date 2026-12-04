@@ -8,6 +8,7 @@ date-modified: last-modified
 
 [Open the app](https://01a2296c-ee52-0c0f-8c15-771fedda149a.share.connect.posit.cloud/){.btn .btn-primary}
 [View the code on GitHub](https://github.com/seth-meyer/Shiny-HIV){.btn .btn-outline-primary}
+[Read the user manual](https://01a2413a-a7b3-ea15-1ba2-c448fbbb2f87.share.connect.posit.cloud/){.btn .btn-outline-primary}
 
 ## What it is
 
@@ -45,6 +46,13 @@ Handle suppressed data openly
 Report everything
 : Each run produces a PDF that records its full configuration, the figures and tables as files, and standalone R and Python scripts that reproduce the results without the app.
 
+## User manual
+
+The [user manual](https://01a2413a-a7b3-ea15-1ba2-c448fbbb2f87.share.connect.posit.cloud/) is an interactive guide, written as a Jupyter notebook, that teaches, chapter by chapter, how to read
+every panel of the app: what it shows, what it can and cannot tell you, the clicks that produce it, and a model
+sentence for writing it up. Its worked example is California in the configuration of the paper. Maps, dropdowns,
+sliders and short self-checks let you practise reading each result before using it on your own state.
+
 ## Why it matters
 
 Small counties often have their HIV counts suppressed, while their STI surveillance is much more complete. If STI rates track where HIV burden sits, health departments have a fuller map to work from. The app makes that question testable state by state. It also makes every answer checkable: each result carries its configuration, and anyone can rerun it in R or Python.
@@ -59,7 +67,7 @@ The app describes associations, not causes. It does not estimate the effect of a
 |---|---|
 | App version | Shiny-HIV 1.6.0 |
 | Data release | `shiny-hiv` v1.0.0 (11 files; checksums, schemas and row counts in its manifest) |
-| Hosting | [Posit Connect Cloud](https://01a2296c-ee52-0c0f-8c15-771fedda149a.share.connect.posit.cloud/) (app) · Cloudflare R2 (data, read-only) |
+| Hosting | [Posit Connect Cloud](https://01a2296c-ee52-0c0f-8c15-771fedda149a.share.connect.posit.cloud/) (app) · [Posit Connect Cloud](https://01a2413a-a7b3-ea15-1ba2-c448fbbb2f87.share.connect.posit.cloud/) (user manual) · Cloudflare R2 (data, read-only) |
 | Source code | [github.com/seth-meyer/Shiny-HIV](https://github.com/seth-meyer/Shiny-HIV) (MIT) |
 
 Every PDF the app produces records the app version, the data release and a SHA-256 fingerprint of each data file, so a result can be traced to the exact data behind it.
