@@ -148,6 +148,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#what-it-is" id="toc-what-it-is" class="nav-link active" data-scroll-target="#what-it-is">What it is</a></li>
   <li><a href="#how-it-is-built" id="toc-how-it-is-built" class="nav-link" data-scroll-target="#how-it-is-built">How it is built</a></li>
   <li><a href="#what-it-can-do" id="toc-what-it-can-do" class="nav-link" data-scroll-target="#what-it-can-do">What it can do</a></li>
+  <li><a href="#user-manual" id="toc-user-manual" class="nav-link" data-scroll-target="#user-manual">User manual</a></li>
   <li><a href="#why-it-matters" id="toc-why-it-matters" class="nav-link" data-scroll-target="#why-it-matters">Why it matters</a></li>
   <li><a href="#data-versions-and-citation" id="toc-data-versions-and-citation" class="nav-link" data-scroll-target="#data-versions-and-citation">Data, versions and citation</a></li>
   </ul>
@@ -182,7 +183,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">November 29, 2026</p>
+      <p class="date-modified">December 4, 2026</p>
     </div>
   </div>
     
@@ -193,7 +194,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><a href="https://01a2296c-ee52-0c0f-8c15-771fedda149a.share.connect.posit.cloud/" class="btn btn-primary">Open the app</a> <a href="https://github.com/seth-meyer/Shiny-HIV" class="btn btn-outline-primary">View the code on GitHub</a></p>
+<p><a href="https://01a2296c-ee52-0c0f-8c15-771fedda149a.share.connect.posit.cloud/" class="btn btn-primary">Open the app</a> <a href="https://github.com/seth-meyer/Shiny-HIV" class="btn btn-outline-primary">View the code on GitHub</a> <a href="https://01a2413a-a7b3-ea15-1ba2-c448fbbb2f87.share.connect.posit.cloud/" class="btn btn-outline-primary">Read the user manual</a></p>
 <section id="what-it-is" class="level2">
 <h2 class="anchored" data-anchor-id="what-it-is">What it is</h2>
 <p>Shiny HIV is a <a href="https://shiny.posit.co/py/">Shiny for Python</a> application for analyzing sexually transmitted infections (STIs) and HIV at the county level across the United States. It runs the analysis behind the first paper of my dissertation. That paper asks whether county STI rates, which are reported far more completely than HIV counts, can show where diagnosed HIV burden is concentrated. The app takes that analysis beyond California to other states.</p>
@@ -238,6 +239,10 @@ Each run produces a PDF that records its full configuration, the figures and tab
 </dd>
 </dl>
 </section>
+<section id="user-manual" class="level2">
+<h2 class="anchored" data-anchor-id="user-manual">User manual</h2>
+<p>The <a href="https://01a2413a-a7b3-ea15-1ba2-c448fbbb2f87.share.connect.posit.cloud/">user manual</a> is an interactive guide, written as a Jupyter notebook, that teaches, chapter by chapter, how to read every panel of the app: what it shows, what it can and cannot tell you, the clicks that produce it, and a model sentence for writing it up. Its worked example is California in the configuration of the paper. Maps, dropdowns, sliders and short self-checks let you practise reading each result before using it on your own state.</p>
+</section>
 <section id="why-it-matters" class="level2">
 <h2 class="anchored" data-anchor-id="why-it-matters">Why it matters</h2>
 <p>Small counties often have their HIV counts suppressed, while their STI surveillance is much more complete. If STI rates track where HIV burden sits, health departments have a fuller map to work from. The app makes that question testable state by state. It also makes every answer checkable: each result carries its configuration, and anyone can rerun it in R or Python.</p>
@@ -269,7 +274,7 @@ Each run produces a PDF that records its full configuration, the figures and tab
 </tr>
 <tr class="odd">
 <td>Hosting</td>
-<td><a href="https://01a2296c-ee52-0c0f-8c15-771fedda149a.share.connect.posit.cloud/">Posit Connect Cloud</a> (app) · Cloudflare R2 (data, read-only)</td>
+<td><a href="https://01a2296c-ee52-0c0f-8c15-771fedda149a.share.connect.posit.cloud/">Posit Connect Cloud</a> (app) · <a href="https://01a2413a-a7b3-ea15-1ba2-c448fbbb2f87.share.connect.posit.cloud/">Posit Connect Cloud</a> (user manual) · Cloudflare R2 (data, read-only)</td>
 </tr>
 <tr class="even">
 <td>Source code</td>
