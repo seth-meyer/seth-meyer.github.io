@@ -183,7 +183,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">December 14, 2026</p>
+      <p class="date-modified">December 17, 2026</p>
     </div>
   </div>
     
@@ -231,7 +231,7 @@ It produces one-year-ahead county forecasts with ridge, LASSO, and elastic net, 
 </dd>
 <dt>Handle suppressed data openly</dt>
 <dd>
-It records whether each county-year value was reported, zero, suppressed, or unavailable. Suppressed HIV counts can be excluded, or filled in within their known range of 1 to 4 cases.
+It records whether each county-year value was reported, zero, suppressed, or unavailable. By default, suppressed HIV counts are multiply imputed within their known range of 1 to 4 cases; they can also be excluded or set to 1, 2.5 or 4 cases. Those three settings are scenarios rather than bounds, and the manual explains what each can and cannot show.
 </dd>
 <dt>Report everything</dt>
 <dd>
@@ -266,7 +266,7 @@ Each run produces a PDF that records its full configuration, the figures and tab
 <tbody>
 <tr class="odd">
 <td>App version</td>
-<td>Shiny-HIV 1.6.0</td>
+<td>Shiny-HIV 1.7.1</td>
 </tr>
 <tr class="even">
 <td>Data release</td>
@@ -284,7 +284,7 @@ Each run produces a PDF that records its full configuration, the figures and tab
 </table>
 <p>Every PDF the app produces records the app version, the data release and a SHA-256 fingerprint of each data file, so a result can be traced to the exact data behind it.</p>
 <p><strong>Data sources.</strong> CDC NCHHSTP <a href="https://www.cdc.gov/nchhstp/atlas/">AtlasPlus</a> county data (HIV diagnoses and prevalence 2008–2024; chlamydia, gonorrhea, and primary and secondary syphilis 2000–2023); U.S. Census Bureau cartographic boundary files, the 2025 county adjacency file, the 2020 Census and the American Community Survey 5-year estimates (table B01003); the CDC PS21-2102 EHE county typology and CBO directory; and the Paper STI Index v2 regions for California.</p>
-<p><strong>Cite as:</strong> Meyer, S. (2026). <em>Shiny HIV</em> (Shiny-HIV 1.6.0, data release shiny-hiv v1.0.0) [Software]. https://github.com/seth-meyer/Shiny-HIV</p>
+<p><strong>Cite as:</strong> Meyer, S. (2026). <em>Shiny HIV</em> (Shiny-HIV 1.7.1, data release shiny-hiv v1.0.0) [Software]. https://github.com/seth-meyer/Shiny-HIV</p>
 <p>Created with Posit™ and Shiny®. Posit, RStudio, and Shiny are trademarks of Posit Software, PBC, all rights reserved, and may be registered in the United States Patent and Trademark Office and in other countries.</p>
 <!-- Embedding: Connect Cloud allows framing (checked 2026-11-29: no X-Frame-Options or CSP frame-ancestors on the
 app URL). Left off on purpose: every page view would start an app session on the Free plan. To embed, uncomment:
