@@ -215,7 +215,7 @@ ul.task-list li input[type="checkbox"] {
 <dl>
 <dt>Build a regional STI index</dt>
 <dd>
-Each county’s rate is measured against its region’s mean in a base year. Users draw the regions themselves and can turn on population weighting.
+Each county’s rate is measured against its region’s mean in a base year. Users draw the regions themselves and can turn on population weighting. New in 1.9.0, the app can also suggest regions: neighbouring counties with similar STI or HIV rates, shown as a preview first. Suggested regions are exploratory and are labelled so in the app and every report; regions drawn on HIV rates carry a second warning, because HIV is the outcome of the regressions.
 </dd>
 <dt>Estimate the HIV–STI relationship</dt>
 <dd>
@@ -223,7 +223,7 @@ For each state it runs 24 regressions (4 regions × 2 HIV measures × 3 STIs) wi
 </dd>
 <dt>Test prediction</dt>
 <dd>
-It checks whether last year’s STI index predicts a county’s HIV rate better than simply carrying last year’s rate forward. Index LASSO, new in 1.8.0, selects which of the last three years predict each regional index, then tests whether past STI indexes improve a forecast of the HIV index. Every test year is forecast from earlier years only, against the last value observed and a regression benchmark.
+It checks whether last year’s STI index predicts a county’s HIV rate better than simply carrying last year’s rate forward. Index LASSO selects which of the last three years predict each regional index, then tests whether past STI indexes improve a forecast of the HIV index. Every test year is forecast from earlier years only, against the last value observed and a regression benchmark.
 </dd>
 <dt>Forecast</dt>
 <dd>
@@ -266,7 +266,7 @@ Each run produces a PDF that records its full configuration, the figures and tab
 <tbody>
 <tr class="odd">
 <td>App version</td>
-<td>Shiny-HIV 1.8.0</td>
+<td>Shiny-HIV 1.9.0</td>
 </tr>
 <tr class="even">
 <td>Data release</td>
@@ -292,7 +292,7 @@ Each run produces a PDF that records its full configuration, the figures and tab
 </table>
 <p>Every PDF the app produces records the app version, the data release and a SHA-256 fingerprint of each data file, so a result can be traced to the exact data behind it.</p>
 <p><strong>Data sources.</strong> CDC NCHHSTP <a href="https://www.cdc.gov/nchhstp/atlas/">AtlasPlus</a> county data (HIV diagnoses and prevalence 2008–2024; chlamydia, gonorrhea, and primary and secondary syphilis 2000–2023); U.S. Census Bureau cartographic boundary files, the 2025 county adjacency file, the 2020 Census and the American Community Survey 5-year estimates (table B01003); the CDC PS21-2102 EHE county typology and CBO directory; and the Paper STI Index v2 regions for California.</p>
-<p><strong>Cite as:</strong> Meyer, S. (2026). <em>Shiny HIV</em> (Shiny-HIV 1.8.0, data release shiny-hiv v1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25362709</p>
+<p><strong>Cite as:</strong> Meyer, S. (2026). <em>Shiny HIV</em> (Shiny-HIV 1.9.0, data release shiny-hiv v1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25362709</p>
 <p>Created with Posit™ and Shiny®. Posit, RStudio, and Shiny are trademarks of Posit Software, PBC, all rights reserved, and may be registered in the United States Patent and Trademark Office and in other countries.</p>
 <!-- Embedding: Connect Cloud allows framing (checked 2026-11-29: no X-Frame-Options or CSP frame-ancestors on the
 app URL). Left off on purpose: every page view would start an app session on the Free plan. To embed, uncomment:
