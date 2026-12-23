@@ -144,7 +144,7 @@
     "href": "CV.html#skills",
     "title": "Curriculum Vitae",
     "section": "Skills",
-    "text": "Skills\n\nProgramming and tools\n\nR, Python, Git, LaTeX, JupyterLab\n\nEconometrics and causal inference\n\nPanel data/fixed effects, DiD, IV, time series, forecasting\n\nMachine learning\n\nLASSO, Ridge, random forests, scikit-learn, NumPy, PyTorch, TensorFlow\n\nLanguages\n\nEnglish (native), French (advanced)"
+    "text": "Skills\n\nProgramming:\n\nR, Python (NumPy, scikit-learn, PyTorch, Shiny), Git, DVC, LaTeX\n\nEconometrics:\n\nPanel/fixed effects, DiD, IV, time series, panel forecasting, multiple imputation\n\nMachine Learning I& TDA:\n\nLASSO, ridge, random forests, persistent homology (GUDHI)\n\nData:\n\nCDC AtlasPlus, U.S. Census, USAspending; LLM-assisted document structuring\n\nRisk I& Compliance:\n\nBSA/AML, regulatory risk analysis\n\nLanguages:\n\nEnglish (native), French (advanced)"
   },
   {
     "objectID": "Projects.html",
