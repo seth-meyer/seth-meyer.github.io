@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Write-ups of analyses, code, and side projects.">
+<meta name="description" content="Open research software from my dissertation.">
 
 <title>Projects – Seth Meyer</title>
 <style>
@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-6a50bd621f08fdc5c26e43d254df0a90.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-75e491d8d7bd5a3cb1e77e681202b122.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-962273bac8b58333fba086c3ce3fb2ac.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-75e491d8d7bd5a3cb1e77e681202b122.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-6f77395e5eb04287cc1a1d4f7a7ad2b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-303517f5e403cc4d98293ec27531728c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-6f77395e5eb04287cc1a1d4f7a7ad2b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -88,9 +88,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-image','listing-title','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-image','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-image","listing-description","listing-categories"],
+      searchColumns: ["listing-title","listing-author","listing-image","listing-description"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -139,12 +139,22 @@ window.Quarto = {
 </script>
 
 <meta property="og:title" content="Projects – Seth Meyer">
-<meta property="og:description" content="Write-ups of analyses, code, and side projects.">
-<meta property="og:image" content="https://seth-meyer.github.io/projects/images/shiny-hiv.svg">
+<meta property="og:description" content="Open research software from my dissertation.">
+<meta property="og:image" content="https://seth-meyer.github.io/projects/images/shiny-hiv.png">
 <meta property="og:site_name" content="Seth Meyer">
+<meta property="og:image:alt" content="Map of Georgia counties by whether their 2023 HIV diagnosis count is published, zero or suppressed, beside a chart of the share in each status by year">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta name="twitter:title" content="Projects – Seth Meyer">
+<meta name="twitter:description" content="Open research software from my dissertation.">
+<meta name="twitter:image" content="https://seth-meyer.github.io/projects/images/shiny-hiv.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="Map of Georgia counties by whether their 2023 HIV diagnosis count is published, zero or suppressed, beside a chart of the share in each status by year">
+<meta name="twitter:image-height" content="630">
+<meta name="twitter:image-width" content="1200">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed fullcontent quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -200,8 +210,7 @@ window.Quarto = {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(2)</span></div><div class="category" data-category="ZWNvbm9tZXRyaWNz">econometrics <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RUhF">EHE <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Zm9yZWNhc3Rpbmc=">forecasting <span class="quarto-category-count">(1)</span></div><div class="category" data-category="SElW">HIV <span class="quarto-category-count">(2)</span></div><div class="category" data-category="U2hpbnk=">Shiny <span class="quarto-category-count">(2)</span></div><div class="category" data-category="U1RJcw==">STIs <span class="quarto-category-count">(1)</span></div><div class="category" data-category="dG9wb2xvZ3k=">topology <span class="quarto-category-count">(1)</span></div></div></div>
+    
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -212,7 +221,7 @@ window.Quarto = {
 
 <div>
   <div class="description">
-    Write-ups of analyses, code, and side projects.
+    Open research software from my dissertation.
   </div>
 </div>
 
@@ -235,58 +244,34 @@ window.Quarto = {
 
 <div class="quarto-listing quarto-listing-container-grid" id="listing-listing">
 <div class="list grid quarto-listing-cols-2">
-<div class="g-col-1" data-index="0" data-categories="SElWJTJDU1RJcyUyQ2Vjb25vbWV0cmljcyUyQ2ZvcmVjYXN0aW5nJTJDU2hpbnk=" data-listing-file-modified-sort="1797733203290" data-listing-reading-time-sort="6" data-listing-word-count-sort="1030">
+<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1798072102545" data-listing-reading-time-sort="6" data-listing-word-count-sort="1083">
 <a href="./projects/shiny-hiv.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="./projects/images/shiny-hiv.svg" class="thumbnail-image card-img" style="height: 180px;">
+<img loading="lazy" src="./projects/images/shiny-hiv.png" class="thumbnail-image card-img" style="height: 200px;" alt="Map of Georgia counties by whether their 2023 HIV diagnosis count is published, zero or suppressed, beside a chart of the share in each status by year">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
 Shiny HIV: Regional Index Estimation for HIV/STIs in the United States
 </h5>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('SElW'); return false;">HIV</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('U1RJcw=='); return false;">STIs</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZWNvbm9tZXRyaWNz'); return false;">econometrics</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Zm9yZWNhc3Rpbmc='); return false;">forecasting</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('U2hpbnk='); return false;">Shiny</div>
-
-</div>
 <div class="card-text listing-description delink">
 <p>A Shiny for Python app that tests, state by state, whether county STI rates show where diagnosed HIV burden is concentrated.</p>
 </div>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="SElWJTJDdG9wb2xvZ3klMkNFSEUlMkNTaGlueQ==" data-listing-file-modified-sort="1797277044086" data-listing-reading-time-sort="4" data-listing-word-count-sort="703">
+<div class="g-col-1" data-index="1" data-listing-file-modified-sort="1798072582222" data-listing-reading-time-sort="4" data-listing-word-count-sort="695">
 <a href="./projects/shiny-tda.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="./projects/images/shiny-tda.svg" class="thumbnail-image card-img" style="height: 180px;">
+<img loading="lazy" src="./projects/images/shiny-tda.png" class="thumbnail-image card-img" style="height: 200px;" alt="Map of U.S. counties shaded by smoothed HIV diagnosis rate relative to the median county, blue below and orange above, with black dots marking hotspot peaks">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
 Shiny TDA: The Shape of HIV Across the United States
 </h5>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('SElW'); return false;">HIV</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('dG9wb2xvZ3k='); return false;">topology</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('RUhF'); return false;">EHE</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('U2hpbnk='); return false;">Shiny</div>
-
-</div>
 <div class="card-text listing-description delink">
-<p>A Shiny for Python app that maps county HIV hotspots from 2008 to 2024 and tests whether the Ending the HIV Epidemic initiative changed them.</p>
+<p>Under development. A Shiny for Python app that maps county HIV hotspots from 2008 to 2024 and tests whether the Ending the HIV Epidemic initiative changed them.</p>
 </div>
 </div>
 </div></a>

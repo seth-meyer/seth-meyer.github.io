@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="A Shiny for Python app that maps county HIV hotspots from 2008 to 2024 and tests whether the Ending the HIV Epidemic initiative changed them.">
+<meta name="description" content="Under development. A Shiny for Python app that maps county HIV hotspots from 2008 to 2024 and tests whether the Ending the HIV Epidemic initiative changed them.">
 
 <title>Shiny TDA: The Shape of HIV Across the United States – Seth Meyer</title>
 <style>
@@ -46,9 +46,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-6a50bd621f08fdc5c26e43d254df0a90.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-75e491d8d7bd5a3cb1e77e681202b122.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-962273bac8b58333fba086c3ce3fb2ac.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-75e491d8d7bd5a3cb1e77e681202b122.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-6f77395e5eb04287cc1a1d4f7a7ad2b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-303517f5e403cc4d98293ec27531728c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-6f77395e5eb04287cc1a1d4f7a7ad2b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -79,9 +79,19 @@ ul.task-list li input[type="checkbox"] {
 
 
 <meta property="og:title" content="Shiny TDA: The Shape of HIV Across the United States – Seth Meyer">
-<meta property="og:description" content="A Shiny for Python app that maps county HIV hotspots from 2008 to 2024 and tests whether the Ending the HIV Epidemic initiative changed them.">
-<meta property="og:image" content="https://seth-meyer.github.io/projects/images/shiny-tda.svg">
+<meta property="og:description" content="Under development. A Shiny for Python app that maps county HIV hotspots from 2008 to 2024 and tests whether the Ending the HIV Epidemic initiative changed them.">
+<meta property="og:image" content="https://seth-meyer.github.io/projects/images/shiny-tda.png">
 <meta property="og:site_name" content="Seth Meyer">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:alt" content="Map of U.S. counties shaded by smoothed HIV diagnosis rate relative to the median county, blue below and orange above, with black dots marking hotspot peaks">
+<meta name="twitter:title" content="Shiny TDA: The Shape of HIV Across the United States – Seth Meyer">
+<meta name="twitter:description" content="Under development. A Shiny for Python app that maps county HIV hotspots from 2008 to 2024 and tests whether the Ending the HIV Epidemic initiative changed them.">
+<meta name="twitter:image" content="https://seth-meyer.github.io/projects/images/shiny-tda.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image-height" content="630">
+<meta name="twitter:image-width" content="1200">
+<meta name="twitter:image:alt" content="Map of U.S. counties shaded by smoothed HIV diagnosis rate relative to the median county, blue below and orange above, with black dots marking hotspot peaks">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -160,17 +170,11 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Shiny TDA: The Shape of HIV Across the United States</h1>
-  <div class="quarto-categories">
-    <div class="quarto-category">HIV</div>
-    <div class="quarto-category">topology</div>
-    <div class="quarto-category">EHE</div>
-    <div class="quarto-category">Shiny</div>
-  </div>
-  </div>
+</div>
 
 <div>
   <div class="description">
-    A Shiny for Python app that maps county HIV hotspots from 2008 to 2024 and tests whether the Ending the HIV Epidemic initiative changed them.
+    Under development. A Shiny for Python app that maps county HIV hotspots from 2008 to 2024 and tests whether the Ending the HIV Epidemic initiative changed them.
   </div>
 </div>
 
@@ -182,7 +186,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">December 14, 2026</p>
+      <p class="date-modified">December 23, 2026</p>
     </div>
   </div>
     
@@ -194,17 +198,17 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="https://01a2296d-9a8e-4945-0db3-c7cd10cc256e.share.connect.posit.cloud/" class="btn btn-primary">Open the app</a> <a href="https://github.com/seth-meyer/Shiny-TDA" class="btn btn-outline-primary">View the code on GitHub</a></p>
-<div class="callout callout-style-default callout-warning callout-titled" title="Working results">
+<div class="callout callout-style-default callout-warning callout-titled" title="Under development">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Warning</span>Working results
+<span class="screen-reader-only">Warning</span>Under development
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Research software, v1 (November 2026). These are working results and have not been peer reviewed.</p>
+<p>The app is online as a development version and may change. The finished version and its user manual are not ready yet. The findings here and in the app are working results and have not been peer reviewed.</p>
 </div>
 </div>
 <p>An interactive tool that uses topological data analysis to map HIV hotspots across U.S. counties from 2008 to 2024. It shows how they are arranged, how they connect, and how they change over time, and it tests whether the federal <a href="https://www.hiv.gov/federal-response/ending-the-hiv-epidemic/overview">Ending the HIV Epidemic</a> (EHE) initiative changed that structure.</p>
@@ -263,17 +267,21 @@ Shiny for Python, backed by a tested Python pipeline. Every design decision is l
 <tbody>
 <tr class="odd">
 <td>App version</td>
-<td>Shiny-TDA 0.0.1 (research software v1)</td>
+<td>Shiny-TDA 0.0.1 (development version)</td>
 </tr>
 <tr class="even">
 <td>Data release</td>
 <td><code>shiny-tda</code> v1.0.0 (2,115 files, 209 MB; checksums, schemas and row counts in its manifest)</td>
 </tr>
 <tr class="odd">
+<td>Status</td>
+<td>Under development; user manual to come</td>
+</tr>
+<tr class="even">
 <td>Hosting</td>
 <td><a href="https://01a2296d-9a8e-4945-0db3-c7cd10cc256e.share.connect.posit.cloud/">Posit Connect Cloud</a> (app) · Cloudflare R2 (data, read-only)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Source code</td>
 <td><a href="https://github.com/seth-meyer/Shiny-TDA">github.com/seth-meyer/Shiny-TDA</a> (code MIT; derived data CC BY 4.0)</td>
 </tr>
@@ -281,12 +289,8 @@ Shiny for Python, backed by a tested Python pipeline. Every design decision is l
 </table>
 <p>The app shows the data release it is reading in its sidebar.</p>
 <p><strong>Data sources.</strong> CDC NCHHSTP <a href="https://www.cdc.gov/nchhstp/atlas/">AtlasPlus</a> county HIV diagnoses and prevalence (ages 13+), 2008–2024; U.S. Census Bureau TIGER/Line and cartographic boundary files (2020; 2024 for Connecticut’s planning regions), the 2025 county adjacency file and the Vintage 2020 population estimates; the HHS/HIV.gov list of Ending the HIV Epidemic Phase 1 jurisdictions (2019).</p>
-<p><strong>Cite as:</strong> Meyer, S. (2026). <em>Shiny TDA: The Shape of HIV Across the United States</em> (v1, data release shiny-tda v1.0.0) [Software and data]. https://github.com/seth-meyer/Shiny-TDA</p>
+<p><strong>Cite as:</strong> Meyer, S. (2026). <em>Shiny TDA: The Shape of HIV Across the United States</em> (development version 0.0.1, data release shiny-tda v1.0.0) [Software and data]. https://github.com/seth-meyer/Shiny-TDA</p>
 <p>Created with Posit™ and Shiny®. Posit, RStudio, and Shiny are trademarks of Posit Software, PBC, all rights reserved, and may be registered in the United States Patent and Trademark Office and in other countries.</p>
-<!-- Embedding: Connect Cloud allows framing (checked 2026-11-29: no X-Frame-Options or CSP frame-ancestors on the
-app URL). Left off on purpose: every page view would start an app session on the Free plan. To embed, uncomment:
-<iframe src="https://01a2296d-9a8e-4945-0db3-c7cd10cc256e.share.connect.posit.cloud/" title="Shiny TDA" style="width:100%; height:85vh; border:0;" loading="lazy"></iframe>
--->
 
 
 </section>

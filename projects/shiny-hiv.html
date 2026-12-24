@@ -46,9 +46,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-6a50bd621f08fdc5c26e43d254df0a90.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-75e491d8d7bd5a3cb1e77e681202b122.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-962273bac8b58333fba086c3ce3fb2ac.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-75e491d8d7bd5a3cb1e77e681202b122.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-6f77395e5eb04287cc1a1d4f7a7ad2b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-303517f5e403cc4d98293ec27531728c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-6f77395e5eb04287cc1a1d4f7a7ad2b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -80,8 +80,18 @@ ul.task-list li input[type="checkbox"] {
 
 <meta property="og:title" content="Shiny HIV: Regional Index Estimation for HIV/STIs in the United States – Seth Meyer">
 <meta property="og:description" content="A Shiny for Python app that tests, state by state, whether county STI rates show where diagnosed HIV burden is concentrated.">
-<meta property="og:image" content="https://seth-meyer.github.io/projects/images/shiny-hiv.svg">
+<meta property="og:image" content="https://seth-meyer.github.io/projects/images/shiny-hiv.png">
 <meta property="og:site_name" content="Seth Meyer">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:alt" content="Map of Georgia counties by whether their 2023 HIV diagnosis count is published, zero or suppressed, beside a chart of the share in each status by year">
+<meta name="twitter:title" content="Shiny HIV: Regional Index Estimation for HIV/STIs in the United States – Seth Meyer">
+<meta name="twitter:description" content="A Shiny for Python app that tests, state by state, whether county STI rates show where diagnosed HIV burden is concentrated.">
+<meta name="twitter:image" content="https://seth-meyer.github.io/projects/images/shiny-hiv.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image-height" content="630">
+<meta name="twitter:image-width" content="1200">
+<meta name="twitter:image:alt" content="Map of Georgia counties by whether their 2023 HIV diagnosis count is published, zero or suppressed, beside a chart of the share in each status by year">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -160,14 +170,7 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Shiny HIV: Regional Index Estimation for HIV/STIs in the United States</h1>
-  <div class="quarto-categories">
-    <div class="quarto-category">HIV</div>
-    <div class="quarto-category">STIs</div>
-    <div class="quarto-category">econometrics</div>
-    <div class="quarto-category">forecasting</div>
-    <div class="quarto-category">Shiny</div>
-  </div>
-  </div>
+</div>
 
 <div>
   <div class="description">
@@ -183,7 +186,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">December 19, 2026</p>
+      <p class="date-modified">December 23, 2026</p>
     </div>
   </div>
     
@@ -197,7 +200,13 @@ ul.task-list li input[type="checkbox"] {
 <p><a href="https://01a2296c-ee52-0c0f-8c15-771fedda149a.share.connect.posit.cloud/" class="btn btn-primary">Open the app</a> <a href="https://github.com/seth-meyer/Shiny-HIV" class="btn btn-outline-primary">View the code on GitHub</a> <a href="https://01a2413a-a7b3-ea15-1ba2-c448fbbb2f87.share.connect.posit.cloud/" class="btn btn-outline-primary">Read the user manual</a></p>
 <section id="what-it-is" class="level2">
 <h2 class="anchored" data-anchor-id="what-it-is">What it is</h2>
-<p>Shiny HIV is a <a href="https://shiny.posit.co/py/">Shiny for Python</a> application for analyzing sexually transmitted infections (STIs) and HIV at the county level across the United States. It runs the analysis behind the first paper of my dissertation. That paper asks whether county STI rates, which are reported far more completely than HIV counts, can show where diagnosed HIV burden is concentrated. The app takes that analysis beyond California to other states.</p>
+<p>Shiny HIV is a <a href="https://shiny.posit.co/py/">Shiny for Python</a> application for analyzing sexually transmitted infections (STIs) and HIV at the county level across the United States. It runs the analysis behind the first paper of my dissertation. That paper asks whether county STI rates, which are reported far more completely than HIV counts, can show where diagnosed HIV burden is concentrated. The paper covers California and Florida; the app extends the analysis to all 50 states and DC.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/shiny-hiv-suppression.webp" class="img-fluid figure-img" alt="Georgia county map of HIV diagnosis status in 2023 (60 published, 30 zero, 69 suppressed), the share of county-years in each status by year, and a year-to-year transition table"></p>
+<figcaption>The app’s Data &amp; suppression tab for Georgia, 2023: 69 of 159 counties have a suppressed HIV diagnosis count.</figcaption>
+</figure>
+</div>
 </section>
 <section id="how-it-is-built" class="level2">
 <h2 class="anchored" data-anchor-id="how-it-is-built">How it is built</h2>

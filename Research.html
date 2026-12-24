@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Works in progress, a technical report and research software on county-level HIV surveillance and federal HIV prevention funding.">
 
 <title>Research – Seth Meyer</title>
 <style>
@@ -45,9 +46,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-6a50bd621f08fdc5c26e43d254df0a90.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-75e491d8d7bd5a3cb1e77e681202b122.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-962273bac8b58333fba086c3ce3fb2ac.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-75e491d8d7bd5a3cb1e77e681202b122.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-6f77395e5eb04287cc1a1d4f7a7ad2b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-303517f5e403cc4d98293ec27531728c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-6f77395e5eb04287cc1a1d4f7a7ad2b7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -78,8 +79,17 @@ ul.task-list li input[type="checkbox"] {
 
 
 <meta property="og:title" content="Research – Seth Meyer">
-<meta property="og:description" content="Economics PhD candidate at UW–Milwaukee studying county-level HIV surveillance and federal HIV prevention funding.">
+<meta property="og:description" content="Works in progress, a technical report and research software on county-level HIV surveillance and federal HIV prevention funding.">
+<meta property="og:image" content="https://seth-meyer.github.io/images/social-card.png">
 <meta property="og:site_name" content="Seth Meyer">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta name="twitter:title" content="Research – Seth Meyer">
+<meta name="twitter:description" content="Works in progress, a technical report and research software on county-level HIV surveillance and federal HIV prevention funding.">
+<meta name="twitter:image" content="https://seth-meyer.github.io/images/social-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image-height" content="630">
+<meta name="twitter:image-width" content="1200">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light">
@@ -168,11 +178,19 @@ ul.task-list li input[type="checkbox"] {
 <section id="using-county-level-sti-surveillance-to-characterize-hiv-burden-a-regional-index-for-california-and-florida" class="level3 area">
 <h3 class="anchored" data-anchor-id="using-county-level-sti-surveillance-to-characterize-hiv-burden-a-regional-index-for-california-and-florida">Using County-Level STI Surveillance to Characterize HIV Burden: A Regional Index for California and Florida</h3>
 <p>I build a regional index from county chlamydia, gonorrhea, and primary and secondary syphilis rates to test whether bacterial STI surveillance can show where diagnosed HIV burden sits across counties in California and Florida (2008–2024). Using a county-year panel built from CDC AtlasPlus data, I estimate region-by-disease specifications with year fixed effects, CR2 cluster-robust inference, and multiple imputation for suppressed HIV counts. STI indices mark between-county differences in HIV burden but do not improve forecasts.</p>
-<p>The analysis runs in <a href="./projects/shiny-hiv.html">Shiny HIV</a>, which extends it to other states and produces matching R and Python replication scripts.</p>
+<p>The analysis runs in <a href="./projects/shiny-hiv.html">Shiny HIV</a>, which extends it to all 50 states and DC and produces Python replication scripts for every run, and R scripts for most.</p>
 </section>
 <section id="federal-hiv-prevention-funding-and-hiv-outcomes-evidence-from-cdc-ps21-2102-in-los-angeles-county-ca" class="level3 area rust">
 <h3 class="anchored" data-anchor-id="federal-hiv-prevention-funding-and-hiv-outcomes-evidence-from-cdc-ps21-2102-in-los-angeles-county-ca">Federal HIV Prevention Funding and HIV Outcomes: Evidence from CDC PS21-2102 in Los Angeles County, CA</h3>
 <p>I estimate the effect of the CDC’s PS21-2102 HIV-prevention funding in Los Angeles County. Funding was received separately by five federally qualified health centers and one community-based organization. Using a dose-response design that separates PS21-2102 from Ryan White funding, I examine whether the type of organization delivering testing, PrEP, and viral-suppression services shapes the return on federal HIV-prevention dollars.</p>
+</section>
+</section>
+<section id="technical-report" class="level2">
+<h2 class="anchored" data-anchor-id="technical-report">Technical report</h2>
+<section id="governing-ai-assisted-development-of-a-research-instrument-a-role-separated-methodological-audit-of-shiny-hiv-releases-1.7.0-to-1.7.6" class="level3 area">
+<h3 class="anchored" data-anchor-id="governing-ai-assisted-development-of-a-research-instrument-a-role-separated-methodological-audit-of-shiny-hiv-releases-1.7.0-to-1.7.6">Governing AI-Assisted Development of a Research Instrument: A Role-Separated Methodological Audit of Shiny-HIV, Releases 1.7.0 to 1.7.6</h3>
+<p>Shiny HIV and its user manual were developed with substantial help from a language model. This report documents how a second model, acting only as an auditor, raised 22 findings against the manual, and how each was checked against the code and decided by me. One of them led to an unreported numerical failure in the imputation engine, since fixed. The report also records the errors each participant made and what remains open. It is a single case, not a substitute for human review.</p>
+<p>December 2026 · Zenodo · <a href="https://doi.org/10.5281/zenodo.25364020">doi:10.5281/zenodo.25364020</a></p>
 </section>
 </section>
 <section id="research-software" class="level2">
@@ -182,7 +200,7 @@ ul.task-list li input[type="checkbox"] {
 <dd>
 A Shiny for Python app that tests, state by state, whether county STI rates show where diagnosed HIV burden is concentrated. <a href="https://01a2296c-ee52-0c0f-8c15-771fedda149a.share.connect.posit.cloud/">Open the app</a>.
 </dd>
-<dt><a href="./projects/shiny-tda.html">Shiny TDA</a></dt>
+<dt><a href="./projects/shiny-tda.html">Shiny TDA</a> (under development)</dt>
 <dd>
 Topological data analysis of county HIV hotspots from 2008 to 2024, and a test of whether the <a href="https://www.hiv.gov/federal-response/ending-the-hiv-epidemic/overview">Ending the HIV Epidemic</a> initiative changed their structure. Working results, not peer reviewed. <a href="https://01a2296d-9a8e-4945-0db3-c7cd10cc256e.share.connect.posit.cloud/">Open the app</a>.
 </dd>
