@@ -157,7 +157,6 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#what-it-is" id="toc-what-it-is" class="nav-link active" data-scroll-target="#what-it-is">What it is</a></li>
   <li><a href="#how-it-is-built" id="toc-how-it-is-built" class="nav-link" data-scroll-target="#how-it-is-built">How it is built</a></li>
-  <li><a href="#what-it-can-do" id="toc-what-it-can-do" class="nav-link" data-scroll-target="#what-it-can-do">What it can do</a></li>
   <li><a href="#why-it-matters" id="toc-why-it-matters" class="nav-link" data-scroll-target="#why-it-matters">Why it matters</a></li>
   <li><a href="#what-it-finds-and-its-limits" id="toc-what-it-finds-and-its-limits" class="nav-link" data-scroll-target="#what-it-finds-and-its-limits">What it finds, and its limits</a></li>
   <li><a href="#data-versions-and-citation" id="toc-data-versions-and-citation" class="nav-link" data-scroll-target="#data-versions-and-citation">Data, versions and citation</a></li>
@@ -214,52 +213,22 @@ ul.task-list li input[type="checkbox"] {
 <p>An interactive tool that uses topological data analysis to map HIV hotspots across U.S. counties from 2008 to 2024. It shows how they are arranged, how they connect, and how they change over time, and it tests whether the federal <a href="https://www.hiv.gov/federal-response/ending-the-hiv-epidemic/overview">Ending the HIV Epidemic</a> (EHE) initiative changed that structure.</p>
 <section id="what-it-is" class="level2">
 <h2 class="anchored" data-anchor-id="what-it-is">What it is</h2>
-<p>Shiny TDA is a research pipeline and interactive app built for my dissertation on the EHE initiative. It treats the county HIV diagnosis rate as terrain over the map. Peaks are hotspots. A peak’s <strong>prominence</strong> is how far it rises above the lowest point you have to cross to reach higher ground.</p>
+<p>Shiny TDA is an open research app, built for my dissertation, for exploring the geography of HIV in the United States. Most maps of HIV show one number per county. This one asks about the pattern those numbers make together: where the hotspots are, how far each one reaches, which ones run into each other, and whether they last. It covers the 48 contiguous states and DC, as a single national map or state by state, for every year from 2008 to 2024.</p>
+<p>The idea behind it is to read the map as terrain. A county’s HIV diagnosis rate is its elevation, so hotspots are peaks, the counties around them are slopes, and low-rate areas are valleys. Topological data analysis (TDA) is the branch of mathematics that describes shapes like these. The app uses it to outline each hotspot, follow it from year to year, and compare one year’s map with another’s. It also shows where the data are thin, because many small counties have counts that are suppressed or zero, and some apparent hotspots are only noise. It is meant for public health readers and economists.</p>
 </section>
 <section id="how-it-is-built" class="level2">
 <h2 class="anchored" data-anchor-id="how-it-is-built">How it is built</h2>
-<dl>
-<dt>Data</dt>
-<dd>
-Public CDC <a href="https://gis.cdc.gov/grasp/nchhstpatlas/main.html">AtlasPlus</a> county counts of HIV diagnoses and prevalence (ages 13+), plus Census county boundaries. Diagnoses are not new infections: they move with testing as well as with transmission.
-</dd>
-<dt>Smoothing</dt>
-<dd>
-Empirical-Bayes rates. Counts the CDC suppresses (1–4 cases) are treated as a range, not as zero.
-</dd>
-<dt>Topology</dt>
-<dd>
-Persistent homology on the network of neighboring counties, plus merge trees, watershed basins, and hotspot tracking from year to year.
-</dd>
-<dt>Inference</dt>
-<dd>
-An event study in R, wild cluster bootstrap p-values, and a second bootstrap that measures how much of the structure is just count noise.
-</dd>
-<dt>App</dt>
-<dd>
-Shiny for Python, backed by a tested Python pipeline. Every design decision is logged with its reason.
-</dd>
-</dl>
-</section>
-<section id="what-it-can-do" class="level2">
-<h2 class="anchored" data-anchor-id="what-it-can-do">What it can do</h2>
-<p>Choose the nation or any contiguous state, then a year and a smoothing method. Each state includes a ring of neighboring counties so its borders aren’t treated as the edge of the map. From there you can:</p>
-<ul>
-<li>click a hotspot to see its peak and the low point that separates it from higher ground;</li>
-<li>see which hotspot each county belongs to, including across state lines;</li>
-<li>follow hotspots as they appear, merge, and disappear over time;</li>
-<li>overlay the counties EHE designated;</li>
-<li>check, year by year, how much of the data is published, zero, or suppressed.</li>
-</ul>
+<p>The app is written in Shiny for Python and displays results computed in advance by a tested Python pipeline, so visitors explore finished results rather than wait for calculations. Those results start from public CDC <a href="https://gis.cdc.gov/grasp/nchhstpatlas/main.html">AtlasPlus</a> county counts of HIV diagnoses and prevalence among people aged 13 and older, joined to Census county boundaries. Because rates in small counties jump around by chance, the pipeline steadies them by borrowing strength from other counties, and it treats counts the CDC suppresses (1–4 cases) as a range rather than as zero. The topology is then built on the network of neighboring counties: a method called persistent homology starts at the highest rates and works down, recording where each hotspot first appears and where it merges into a higher one. Those records give the app its peaks, the area belonging to each, and their paths through time.</p>
 </section>
 <section id="why-it-matters" class="level2">
 <h2 class="anchored" data-anchor-id="why-it-matters">Why it matters</h2>
-<p>A standard map ranks counties by how high their rates are. Prominence ranks them by how much they stand out from their surroundings, which is a different question. The results show which EHE counties are hotspots in their own right and which sit on the slopes of a neighbor’s hotspot.</p>
+<p>A standard map ranks counties by how high their rates are, and that ranking can mislead. A county may have a high rate only because it sits beside a much larger hotspot, while another with a lower rate may tower over everything around it. <strong>Prominence</strong> separates the two cases. As with a mountain, it measures how far a peak rises above the lowest point you must cross to reach higher ground. A county with high prominence is a hotspot in its own right, a local concentration that its neighbors do not explain. A county on the slope of a neighbor’s hotspot has a rate that climbs toward a peak somewhere else, sometimes across a state line. The distinction matters for policy because the federal Ending the HIV Epidemic initiative directs its first phase largely to individual counties, while hotspots do not stop at county borders. Seeing which EHE counties are peaks and which are slopes raises a question a ranked list cannot: whether a county’s epidemic is best understood on its own or as part of a larger regional one. Prominence describes the pattern of diagnoses, not its cause, and diagnoses reflect testing as well as transmission.</p>
 </section>
 <section id="what-it-finds-and-its-limits" class="level2">
 <h2 class="anchored" data-anchor-id="what-it-finds-and-its-limits">What it finds, and its limits</h2>
-<p>An event study of prominence finds no detectable change after 2020 (453 hotspot pairs, 29 treated, in 18 states; p = 0.59). The reason can be measured. The low point between hotspots is usually a small county with suppressed or zero counts, and about two-thirds of the estimate’s uncertainty is count noise there. Redrawing the counts at random moves the national picture by more than a typical hotspot stands out.</p>
-<p>For anyone using topological methods on small-area health data, that noise floor is a result in its own right: it shows how much signal is there before the analysis starts.</p>
+<p>The app’s main test asks whether hotspots in EHE counties became less prominent after the initiative began. It starts from 453 hotspots across the country, defined from 2012–2014 data, before EHE counties were chosen. Each one pairs a peak with the low point that separates it from higher ground, and the same two counties are followed every year. An event study, which compares how two groups change over time, then sets the 29 hotspots where the peak is an EHE county and the low point is not, spread over 18 states, against the rest. After 2020, it finds no detectable difference between the groups (p = 0.59).</p>
+<p>That is not evidence that the initiative had no effect. The estimates are too imprecise to tell: they are consistent with no change, and also with a decline in prominence of about 30%. Most of that imprecision has a single source. Prominence is the gap between a peak and its low point, and while the peak is often a large county with a well-measured rate, the low point is usually a small one with few or no reported cases. Chance variation in those small counts accounts for about two-thirds of the uncertainty in the estimates.</p>
+<p>The same problem affects the map as a whole. When the county counts are redrawn at random, with the underlying rates held fixed, the national pattern typically shifts by more than the prominence of a typical hotspot, and by more than it changes from one real year to the next. This <strong>noise floor</strong> is a useful result in its own right. It warns against reading too much into any one hotspot or any single year’s change, and it gives others who apply topological methods to small-area health data a way to check how much signal they have before they begin.</p>
 </section>
 <section id="data-versions-and-citation" class="level2">
 <h2 class="anchored" data-anchor-id="data-versions-and-citation">Data, versions and citation</h2>
